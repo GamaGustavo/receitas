@@ -1,7 +1,4 @@
 # Padrão de Páginas de Receitas
-**Site:** `receitas.gamagustavo.com.br` · **Versão:** 1.0 · **Dez/2026**
-**Local sugerido no repo:** `docs/padrao-receitas.md`
-**Implementação de referência:** `/Peru_natal/` (Peru de Natal 2.0 — versão com calculadora integrada)
 
 ---
 
