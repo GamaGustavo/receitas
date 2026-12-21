@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salmoura de Natal do Bubu — Peru de ±4 kg | A receita do vídeo</title>
+<meta name="description" content="A receita do vídeo do Bubu: salmoura inteligente para um peru de ±4 kg. Ingredientes, modo de fazer, calculadora de adaptação e cronograma pra não chorar no dia 24.">
+<meta name="theme-color" content="#0B1210">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦃</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,600&family=Space+Grotesk:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* ============ FUNDAÇÃO / PALETA DA CEIA ============ */
+:root{
+  --pine-950:#0B1210; --pine-900:#0F1A16; --pine-800:#15251F; --pine-700:#1D332B; --pine-600:#2A4A3E;
+  --cream:#F4EBDD; --cream-soft:#D8DCCC; --muted:#9FB3A6; --faint:#6E8377;
+  --gold:#F2A93B; --gold-2:#F7C948; --gold-deep:#C97F1B; --gold-ink:#2A1608;
+  --red:#E5484D; --red-2:#FF6B6E; --red-deep:#B3202E;
+  --green:#8FD14F; --green-2:#57C785; --green-deep:#3E7A4C;
+  --cyan:#5EC8D8; --cyan-2:#8FE3EE; --cyan-deep:#1E5A66;
+  --line:rgba(244,235,221,.12); --line-strong:rgba(244,235,221,.22);
+  --card:linear-gradient(160deg,rgba(244,235,221,.055),rgba(244,235,221,.015));
+  --nav-h:72px; --scrollY:0;
+  --r-lg:22px; --r-md:16px; --r-sm:10px;
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --f-body:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-hand:"Caveat","Comic Sans MS",cursive;
+  --shadow-gold:0 14px 44px rgba(242,169,59,.16);
+  --ease:cubic-bezier(.22,.9,.3,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{
+  background:var(--pine-950); color:var(--cream);
+  font-family:var(--f-body); font-size:16.5px; line-height:1.6;
+  padding-top:var(--nav-h);
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--gold);color:var(--gold-ink)}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:3px;border-radius:6px}
+[id]{scroll-margin-top:calc(var(--nav-h) + 18px)}
+
+/* scrollbar da casa */
+html{scrollbar-color:var(--gold-deep) var(--pine-900);scrollbar-width:thin}
+::-webkit-scrollbar{width:12px;height:8px}
+::-webkit-scrollbar-track{background:var(--pine-900)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold),var(--red-deep));border-radius:8px;border:3px solid var(--pine-900)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--gold-2),var(--red))}
+.nav-links::-webkit-scrollbar{height:5px}
+.nav-links::-webkit-scrollbar-thumb{border-width:1px;background:var(--gold-deep)}
+
+/* ============ CAMADAS DE FUNDO ============ */
+.bg{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;
+  background:
+    radial-gradient(1100px 700px at 85% -10%, rgba(242,169,59,.13), transparent 60%),
+    radial-gradient(900px 700px at -10% 30%, rgba(229,72,77,.10), transparent 60%),
+    radial-gradient(1000px 900px at 60% 110%, rgba(30,90,102,.22), transparent 62%),
+    linear-gradient(180deg,#0C1411 0%, #0B1210 40%, #0A100F 100%);
+}
+.aurora{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;will-change:transform}
+.au-1{width:52vw;height:52vw;left:-12vw;top:-14vw;background:radial-gradient(circle,rgba(242,169,59,.30),rgba(201,127,27,.10) 55%,transparent 70%);animation:drift1 46s ease-in-out infinite alternate;transform:translateY(calc(var(--scrollY)*-.03px))}
+.au-2{width:44vw;height:44vw;right:-10vw;top:22vh;background:radial-gradient(circle,rgba(229,72,77,.26),rgba(179,32,46,.08) 55%,transparent 70%);animation:drift2 58s ease-in-out infinite alternate}
+.au-3{width:60vw;height:46vw;left:16vw;bottom:-20vh;background:radial-gradient(circle,rgba(94,200,216,.20),rgba(30,90,102,.08) 55%,transparent 72%);animation:drift3 52s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(9vw,7vh) rotate(18deg)}}
+@keyframes drift2{to{transform:translate(-8vw,-6vh) rotate(-14deg)}}
+@keyframes drift3{to{transform:translate(-6vw,-9vh) rotate(10deg)}}
+.grain{position:fixed;inset:-50%;z-index:40;pointer-events:none;opacity:.055;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.4s steps(4) infinite;
+}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-2%,3%)}50%{transform:translate(3%,-2%)}75%{transform:translate(-3%,-3%)}100%{transform:translate(2%,2%)}}
+.snow{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-6vh;display:block;border-radius:50%;background:#FFF;animation:fall var(--t) linear infinite;animation-delay:var(--dl)}
+@keyframes fall{to{transform:translate3d(var(--sx),112vh,0)}}
+
+/* ============ TIPOGRAFIA / PADRÕES ============ */
+.wrap{width:min(1140px,92vw);margin-inline:auto;position:relative}
+.kicker{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.6em}
+.kicker::before{content:"";width:26px;height:2px;background:currentColor;border-radius:2px}
+h1,h2,h3{font-family:var(--f-display);line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:900;margin:.35em 0 .3em}
+.lead{color:var(--muted);max-width:62ch;font-size:1.06rem}
+.hand{font-family:var(--f-hand);font-weight:700}
+.ic{width:1.15em;height:1.15em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+section{padding:clamp(64px,9vw,110px) 0;position:relative}
+.sec-head{position:relative;margin-bottom:clamp(30px,4vw,52px)}
+.ghost{position:absolute;right:-8px;top:-58px;font-family:var(--f-display);font-weight:900;font-size:clamp(90px,14vw,170px);line-height:1;color:var(--gold);opacity:.055;pointer-events:none;user-select:none}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--line-strong) 30%,rgba(242,169,59,.35) 50%,var(--line-strong) 70%,transparent)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-weight:700;font-size:.98rem;
+  padding:.85em 1.5em;border-radius:999px;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s,border-color .25s;
+  border:1.5px solid transparent;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,var(--gold-deep));color:var(--gold-ink);box-shadow:0 8px 26px rgba(242,169,59,.28)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(242,169,59,.4)}
+.btn-ghost{border-color:var(--line-strong);color:var(--cream);background:rgba(244,235,221,.03)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2);transform:translateY(-2px)}
+.btn-sm{padding:.55em 1.05em;font-size:.88rem}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;border:1.5px solid var(--line-strong);color:var(--cream);transition:.25s var(--ease)}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold-2);transform:translateY(-2px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,3vw,30px);position:relative;transition:border-color .3s,transform .3s var(--ease),box-shadow .3s}
+.card:hover{border-color:rgba(242,169,59,.28)}
+.pill{display:inline-flex;align-items:center;gap:.45em;font-size:.8rem;font-weight:700;padding:.32em .85em;border-radius:999px;border:1px solid var(--line-strong);color:var(--cream-soft);background:rgba(11,18,16,.5)}
+.pill .ic{width:1em;height:1em}
+.tag-gold{background:rgba(242,169,59,.14);border-color:rgba(242,169,59,.45);color:var(--gold-2)}
+.tag-red{background:rgba(229,72,77,.14);border-color:rgba(229,72,77,.5);color:var(--red-2)}
+.tag-cyan{background:rgba(94,200,216,.13);border-color:rgba(94,200,216,.45);color:var(--cyan-2)}
+.tag-green{background:rgba(143,209,79,.13);border-color:rgba(143,209,79,.45);color:var(--green)}
+
+/* reveals */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+.rise{opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
+body.loaded .rise{opacity:1;transform:none}
+
+/* ============ NAV ============ */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(11,18,16,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{width:min(1200px,94vw);margin-inline:auto;display:flex;align-items:center;gap:18px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--f-display);font-weight:900;font-size:1.12rem;letter-spacing:.01em}
+.brand-mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold-2),var(--red));color:var(--gold-ink);box-shadow:0 6px 18px rgba(229,72,77,.35)}
+.brand-mark .ic{width:22px;height:22px;stroke-width:2.1}
+.brand small{display:block;font-family:var(--f-body);font-weight:500;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.nav-links{display:flex;gap:4px;margin-inline:auto}
+.nav-link{font-size:.92rem;font-weight:500;color:var(--muted);padding:.5em .95em;border-radius:999px;transition:.25s;position:relative}
+.nav-link:hover{color:var(--cream);background:rgba(244,235,221,.05)}
+.nav-link.active{color:var(--gold-2);background:rgba(242,169,59,.12)}
+.nav-right{display:flex;align-items:center;gap:10px;margin-left:auto}
+.nav-chip{font-size:.8rem;font-weight:700;color:var(--red-2);border:1px solid rgba(229,72,77,.4);background:rgba(229,72,77,.1);padding:.42em .9em;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:920px){
+  .nav-in{flex-wrap:wrap;gap:8px 14px;padding:10px 0 0}
+  .nav-links{order:3;width:100%;margin:0;overflow-x:auto;padding:6px 2px 10px;scrollbar-width:thin}
+  .nav-link{flex:none;font-size:.86rem}
+  .nav-chip{display:none}
+  .brand small{display:none}
+}
+@media(max-width:520px){.nav .btn span{display:none}.nav .btn{padding:.7em .9em}}
+
+/* ============ HERO ============ */
+.hero{min-height:calc(100svh - var(--nav-h));display:flex;align-items:center;padding:clamp(30px,5vw,60px) 0 clamp(50px,6vw,80px);
+  background:radial-gradient(900px 520px at 78% 40%, rgba(242,169,59,.09), transparent 65%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,60px);align-items:center}
+.hero-kicker{color:var(--red-2);margin-bottom:18px}
+.hero h1{font-size:clamp(2.9rem,7.2vw,5.6rem);font-weight:900;line-height:.98}
+.hero h1 .l2{display:block;background:linear-gradient(100deg,var(--gold-2) 5%,var(--gold) 35%,var(--red-2) 75%,var(--gold-2) 105%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero-sub{margin:20px 0 6px;color:var(--cream-soft);font-size:clamp(1.02rem,1.6vw,1.2rem);max-width:52ch}
+.hero-sub b{color:var(--gold-2)}
+.hero-hand{font-size:1.7rem;color:var(--green);transform:rotate(-2.5deg);display:inline-block;margin:2px 0 18px}
+.hero-badges{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:26px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-meta{margin-top:20px;font-size:.86rem;color:var(--faint);display:flex;align-items:center;gap:.5em}
+.hero-art{position:relative;transform:translateY(calc(var(--scrollY)*-.045px));will-change:transform}
+.hero-art svg{width:100%;height:auto;filter:drop-shadow(0 24px 70px rgba(242,169,59,.14))}
+.scroll-hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);color:var(--faint);font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:4px;animation:hint 2.4s ease-in-out infinite}
+@keyframes hint{50%{transform:translate(-50%,7px)}}
+@media(max-width:920px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{max-width:440px;margin-inline:auto;order:2}
+  .scroll-hint{display:none}
+}
+/* animações da cena */
+.scene-float{animation:sceneFloat 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes sceneFloat{50%{transform:translateY(-9px)}}
+.bob{animation:bob 3.6s ease-in-out infinite;animation-delay:var(--bd,0s);transform-box:fill-box;transform-origin:center}
+@keyframes bob{50%{transform:translateY(-4px) rotate(2deg)}}
+.bub{animation:bubRise var(--t,5s) linear infinite;animation-delay:var(--dl,0s);transform-box:fill-box}
+@keyframes bubRise{0%{transform:translate(0,0);opacity:0}12%{opacity:.8}88%{opacity:.5}100%{transform:translate(var(--dx,6px),-268px);opacity:0}}
+.twinkle{animation:twinkle var(--t,3.2s) ease-in-out infinite;animation-delay:var(--dl,0s);transform-box:fill-box;transform-origin:center}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+
+/* ============ MARQUEE ============ */
+.marquee-band{overflow:clip;padding:14px 0;background:transparent}
+.marquee{transform:rotate(-1.3deg) scale(1.02);background:linear-gradient(90deg,var(--red-deep),var(--red) 45%,var(--red-deep));border-block:1px solid rgba(255,233,214,.25);overflow:hidden;padding:11px 0;box-shadow:0 12px 40px rgba(179,32,46,.3)}
+.marquee-track{display:flex;width:max-content;animation:scrollX 30s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-group{display:flex;align-items:center;gap:2.2rem;padding-right:2.2rem;font-family:var(--f-display);font-weight:700;font-size:1rem;letter-spacing:.14em;color:#FFE9D6;white-space:nowrap}
+.marquee-group b{color:var(--gold-2);font-weight:900}
+@keyframes scrollX{to{transform:translateX(-50%)}}
+
+/* ============ INGREDIENTES ============ */
+#ingredientes{background:radial-gradient(800px 500px at 12% 20%, rgba(143,209,79,.05), transparent 60%)}
+#ingredientes .kicker{color:var(--green)}
+.ing-progress{display:flex;align-items:center;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+.ing-track{flex:1;min-width:200px;height:12px;border-radius:99px;background:var(--pine-800);border:1px solid var(--line);overflow:hidden}
+.ing-bar{height:100%;width:0%;border-radius:99px;background:linear-gradient(90deg,var(--green-2),var(--gold-2),var(--gold));transition:width .5s var(--ease);box-shadow:0 0 14px rgba(242,169,59,.5)}
+.ing-count{font-weight:700;font-size:.92rem;color:var(--cream-soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ing-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:820px){.ing-grid{grid-template-columns:1fr}}
+.ing-card h3{font-size:1.5rem;font-weight:900;display:flex;align-items:center;gap:12px;margin-bottom:4px}
+.ing-ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;flex:none}
+.ing-ic .ic{width:22px;height:22px}
+.liquid-ic{background:linear-gradient(135deg,rgba(94,200,216,.25),rgba(30,90,102,.4));color:var(--cyan-2);border:1px solid rgba(94,200,216,.4)}
+.aroma-ic{background:linear-gradient(135deg,rgba(143,209,79,.25),rgba(62,122,76,.4));color:var(--green);border:1px solid rgba(143,209,79,.4)}
+.ing-sub{font-size:.85rem;color:var(--faint);margin-bottom:16px}
+.ing-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.ing-item label{display:flex;align-items:flex-start;gap:13px;padding:11px 13px;border-radius:var(--r-md);border:1px solid transparent;cursor:pointer;transition:.25s var(--ease)}
+.ing-item label:hover{background:rgba(244,235,221,.045);border-color:var(--line)}
+.ing-item input{position:absolute;opacity:0;pointer-events:none}
+.box{width:24px;height:24px;border-radius:8px;border:2px solid var(--line-strong);display:grid;place-items:center;flex:none;margin-top:2px;transition:.25s var(--ease);color:var(--gold-ink)}
+.box .ic{width:14px;height:14px;stroke-width:3.2;opacity:0;transform:scale(.4);transition:.25s var(--ease)}
+.ing-item input:checked ~ .box{background:linear-gradient(135deg,var(--gold-2),var(--gold));border-color:var(--gold);box-shadow:0 4px 14px rgba(242,169,59,.35)}
+.ing-item input:checked ~ .box .ic{opacity:1;transform:scale(1)}
+.ing-item input:focus-visible ~ .box{outline:2.5px solid var(--gold);outline-offset:3px}
+.ing-txt{flex:1;min-width:0}
+.ing-name{font-weight:500;transition:.25s}
+.ing-name b{color:var(--gold-2);font-weight:700;font-variant-numeric:tabular-nums;margin-right:.35em}
+.ing-item input:checked ~ .ing-txt .ing-name{color:var(--faint)}
+.ing-item input:checked ~ .ing-txt .ing-name b{color:var(--gold-deep)}
+.ing-note{display:block;font-size:.8rem;color:var(--faint);font-style:italic}
+.ing-flag{display:inline-block;margin-top:5px;font-size:.74rem;font-weight:700;padding:.22em .7em;border-radius:99px}
+.equip{margin-top:22px;display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.equip strong{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-right:4px}
+.science{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+@media(max-width:820px){.science{grid-template-columns:1fr}}
+.sci-card{padding:20px 22px;border-radius:var(--r-lg);border:1px solid var(--line);background:var(--card)}
+.sci-card h4{font-family:var(--f-display);font-size:1.12rem;font-weight:700;display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.sci-card p{font-size:.9rem;color:var(--muted)}
+.sci-bic h4{color:var(--green)}.sci-msg h4{color:var(--cyan-2)}.sci-mayo h4{color:var(--red-2)}
+.sci-card .hand{font-size:1.25rem;color:var(--gold-2)}
+
+/* ============ PREPARO ============ */
+#preparo{background:radial-gradient(800px 600px at 90% 10%, rgba(242,169,59,.05), transparent 60%)}
+#preparo .kicker{color:var(--gold)}
+.steps-grid{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:start}
+@media(max-width:920px){.steps-grid{grid-template-columns:1fr}.steps-aside{position:static!important}}
+.steps-aside{position:sticky;top:calc(var(--nav-h) + 20px);display:flex;flex-direction:column;gap:16px}
+.ring-card{display:flex;align-items:center;gap:18px}
+.ring{width:84px;height:84px;flex:none}
+.ring-bg{stroke:var(--pine-700);stroke-width:7;fill:none}
+.ring-fg{stroke:url(#ringGrad);stroke-width:7;fill:none;stroke-linecap:round;stroke-dasharray:188.5;stroke-dashoffset:188.5;transition:stroke-dashoffset .6s var(--ease);transform:rotate(-90deg);transform-origin:center}
+.ring-num{font-family:var(--f-display);font-weight:900;font-size:1.35rem;fill:var(--cream)}
+.ring-info strong{display:block;font-size:1.02rem}
+.ring-info span{font-size:.84rem;color:var(--muted)}
+.next-card{border-left:3px solid var(--gold)}
+.next-card .kicker{color:var(--gold);font-size:.68rem;margin-bottom:6px}
+.next-title{font-family:var(--f-display);font-weight:700;font-size:1.2rem;margin-bottom:12px}
+.fridge-note{display:flex;gap:12px;align-items:flex-start;font-size:.88rem;color:var(--muted)}
+.fridge-note .ic{color:var(--cyan-2);width:22px;height:22px;margin-top:2px}
+.fridge-note a{color:var(--cyan-2);font-weight:700;border-bottom:1px dashed rgba(94,200,216,.5)}
+.fridge-note a:hover{color:var(--cyan)}
+.steps-list{display:flex;flex-direction:column;gap:16px;counter-reset:step}
+.step-card{display:grid;grid-template-columns:auto 1fr;gap:18px;padding:24px;transition:.35s var(--ease)}
+.step-num{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-family:var(--f-display);font-weight:900;font-size:1.35rem;background:linear-gradient(150deg,var(--pine-700),var(--pine-800));border:1px solid var(--line-strong);color:var(--gold-2);position:relative;flex:none}
+.step-num .done-ic{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold-2),var(--gold));border-radius:16px;color:var(--gold-ink);opacity:0;transform:scale(.5);transition:.3s var(--ease)}
+.step-num .done-ic .ic{width:24px;height:24px;stroke-width:3}
+.step-body h3{font-size:1.3rem;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px}
+.step-body h3 .ic{color:var(--gold);width:22px;height:22px}
+.step-body p{color:var(--cream-soft);font-size:.99rem}
+.step-tip{margin-top:10px;font-size:.84rem;color:var(--faint);display:flex;gap:8px;align-items:flex-start}
+.step-tip .ic{width:16px;height:16px;margin-top:3px;color:var(--cyan)}
+.step-tip a{color:var(--cyan-2);font-weight:700}
+.step-foot{margin-top:14px}
+.step-done{display:inline-flex;align-items:center;gap:.5em;font-size:.86rem;font-weight:700;padding:.5em 1.1em;border-radius:99px;border:1.5px solid var(--line-strong);color:var(--muted);transition:.25s var(--ease)}
+.step-done:hover{border-color:var(--gold);color:var(--gold-2)}
+.step-card.done{opacity:.72;border-color:rgba(143,209,79,.35)}
+.step-card.done .step-num .done-ic{opacity:1;transform:scale(1)}
+.step-card.done .step-done{background:rgba(143,209,79,.14);border-color:rgba(143,209,79,.5);color:var(--green)}
+.step-card.warn-step{border-color:rgba(229,72,77,.4);background:linear-gradient(160deg,rgba(229,72,77,.07),rgba(244,235,221,.015))}
+.step-card.warn-step .step-num{color:var(--red-2);border-color:rgba(229,72,77,.45)}
+.step-card.warn-step h3 .ic{color:var(--red-2)}
+@media(max-width:560px){.step-card{grid-template-columns:1fr}.step-num{width:46px;height:46px}}
+
+/* ============ CALCULADORA ============ */
+#calculadora{background:radial-gradient(900px 640px at 15% 15%, rgba(94,200,216,.07), transparent 60%),radial-gradient(700px 500px at 95% 85%, rgba(30,90,102,.14), transparent 60%)}
+#calculadora .kicker{color:var(--cyan)}
+#calculadora .ghost{color:var(--cyan)}
+.formulas-ref{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:28px}
+@media(max-width:820px){.formulas-ref{grid-template-columns:1fr}}
+.fref{padding:16px 18px;border-radius:var(--r-md);border:1px dashed rgba(94,200,216,.4);background:rgba(94,200,216,.05);font-size:.88rem}
+.fref b{display:block;color:var(--cyan-2);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:5px}
+.fref em{font-style:normal;color:var(--gold-2);font-weight:700}
+.math-note{font-size:.9rem;color:var(--muted);margin-bottom:26px;display:flex;gap:10px;align-items:flex-start}
+.math-note .hand{font-size:1.3rem;color:var(--gold-2)}
+.calc-grid{display:grid;grid-template-columns:360px 1fr;gap:24px;align-items:start}
+@media(max-width:980px){.calc-grid{grid-template-columns:1fr}}
+.controls{border-color:rgba(94,200,216,.3);background:linear-gradient(165deg,rgba(94,200,216,.07),rgba(244,235,221,.02))}
+.controls h3{font-size:1.25rem;font-weight:900;display:flex;gap:10px;align-items:center;margin-bottom:18px}
+.controls h3 .ic{color:var(--cyan-2)}
+.ctrl{margin-bottom:20px}
+.ctrl-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:9px}
+.ctrl-head label{font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ctrl-val{font-family:var(--f-display);font-weight:900;font-size:1.5rem;color:var(--gold-2);font-variant-numeric:tabular-nums}
+.ctrl-val small{font-size:.85rem;color:var(--faint);font-family:var(--f-body);font-weight:500}
+.slider-row{display:flex;align-items:center;gap:10px}
+.stepper{width:38px;height:38px;border-radius:11px;border:1.5px solid var(--line-strong);display:grid;place-items:center;color:var(--cream);transition:.2s;flex:none}
+.stepper:hover{border-color:var(--cyan);color:var(--cyan-2);background:rgba(94,200,216,.1)}
+.stepper:active{transform:scale(.9)}
+.stepper .ic{width:16px;height:16px;stroke-width:2.6}
+input[type=range]{-webkit-appearance:none;appearance:none;flex:1;height:30px;background:transparent;cursor:pointer;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:99px;background:linear-gradient(90deg,var(--cyan) var(--p),var(--pine-700) var(--p));border:1px solid var(--line)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;margin-top:-8px;background:linear-gradient(135deg,var(--gold-2),var(--gold));border:2.5px solid var(--pine-950);box-shadow:0 0 0 2px var(--gold),0 4px 12px rgba(242,169,59,.5);transition:transform .2s}
+input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.18)}
+input[type=range]::-moz-range-track{height:8px;border-radius:99px;background:var(--pine-700);border:1px solid var(--line)}
+input[type=range]::-moz-range-progress{height:8px;border-radius:99px;background:var(--cyan)}
+input[type=range]::-moz-range-thumb{width:19px;height:19px;border-radius:50%;background:linear-gradient(135deg,var(--gold-2),var(--gold));border:2.5px solid var(--pine-950);box-shadow:0 0 0 2px var(--gold)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.preset{font-size:.82rem;font-weight:700;padding:.48em .95em;border-radius:99px;border:1.5px solid var(--line-strong);color:var(--cream-soft);transition:.22s var(--ease)}
+.preset:hover{border-color:var(--gold);color:var(--gold-2);transform:translateY(-2px)}
+.preset.on{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--gold-ink);border-color:var(--gold);box-shadow:0 5px 16px rgba(242,169,59,.3)}
+.switches{display:flex;flex-direction:column;gap:12px;margin-bottom:22px}
+.switch-row{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.9rem;color:var(--cream-soft);cursor:pointer}
+.switch-row input{position:absolute;opacity:0;pointer-events:none}
+.switch{width:46px;height:26px;border-radius:99px;background:var(--pine-700);border:1px solid var(--line-strong);position:relative;transition:.25s;flex:none}
+.switch::after{content:"";position:absolute;top:2.5px;left:3px;width:19px;height:19px;border-radius:50%;background:var(--muted);transition:.25s var(--ease)}
+.switch-row input:checked ~ .switch{background:linear-gradient(90deg,var(--cyan-deep),var(--cyan));border-color:var(--cyan)}
+.switch-row input:checked ~ .switch::after{left:22px;background:#FFF}
+.switch-row input:focus-visible ~ .switch{outline:2.5px solid var(--gold);outline-offset:3px}
+.ctrl-actions{display:flex;gap:10px;flex-wrap:wrap}
+.calc-right{display:flex;flex-direction:column;gap:20px}
+.calc-top{display:grid;grid-template-columns:270px 1fr;gap:20px;align-items:stretch}
+@media(max-width:680px){.calc-top{grid-template-columns:1fr}}
+.viz-card{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;border-color:rgba(94,200,216,.3)}
+.viz-card svg{width:100%;max-width:250px;height:auto}
+.viz-cap{font-size:.74rem;color:var(--faint);text-align:center;margin-top:8px}
+.viz-hint{font-size:.8rem;font-weight:700;color:var(--gold-2);text-align:center;margin-top:6px;min-height:1.2em}
+.viz-hint.bad{color:var(--red-2)}
+#calcViz .vwall{transition:stroke .3s}
+#calcViz.overflow .vwall{stroke:var(--red-2)}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:460px){.results{grid-template-columns:1fr}}
+.res{padding:18px;border-radius:var(--r-lg);border:1px solid var(--line);background:var(--card);position:relative;overflow:hidden}
+.res::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--rc,var(--gold))}
+.res-head{display:flex;align-items:center;gap:9px;font-size:.82rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.res-emoji{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:1rem;background:rgba(244,235,221,.06);border:1px solid var(--line)}
+.res-val{font-family:var(--f-display);font-weight:900;font-size:clamp(1.9rem,3vw,2.5rem);line-height:1;color:var(--rc,var(--gold-2));font-variant-numeric:tabular-nums}
+.res-val small{font-size:1rem;color:var(--faint);font-family:var(--f-body);font-weight:500;margin-left:.2em}
+.res-val.pop{animation:pop .3s var(--ease)}
+@keyframes pop{40%{transform:scale(1.07)}}
+.res-break{display:block;font-size:.76rem;color:var(--faint);margin-top:7px;font-variant-numeric:tabular-nums}
+.res-salt{--rc:#F4EBDD}.res-sugar{--rc:var(--gold-2)}.res-msg{--rc:var(--cyan-2)}.res-bic{--rc:var(--green)}
+.calc-chips{display:flex;flex-wrap:wrap;gap:9px}
+.video-badge{border-color:rgba(143,209,79,.55);background:rgba(143,209,79,.12);color:var(--green);animation:pop .4s var(--ease)}
+.over-badge{border-color:rgba(229,72,77,.55);background:rgba(229,72,77,.12);color:var(--red-2)}
+.live-formulas{padding:20px 22px;border-radius:var(--r-lg);border:1px dashed rgba(94,200,216,.35);background:rgba(11,18,16,.55);display:flex;flex-direction:column;gap:9px;font-size:.9rem}
+.lf{display:flex;flex-wrap:wrap;gap:.5em;align-items:baseline;font-variant-numeric:tabular-nums}
+.lf b{color:var(--cyan-2);min-width:96px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.lf code{font-family:var(--f-body);color:var(--muted)}
+.lf strong{color:var(--gold-2);font-weight:700}
+.safety{margin-top:20px;display:flex;gap:12px;align-items:flex-start;font-size:.88rem;color:var(--muted);border:1px solid rgba(94,200,216,.3);background:rgba(94,200,216,.06);border-radius:var(--r-md);padding:15px 18px}
+.safety .ic{color:var(--cyan-2);width:20px;height:20px;margin-top:2px}
+
+/* ============ CRONOGRAMA ============ */
+#cronograma{background:radial-gradient(900px 600px at 85% 20%, rgba(229,72,77,.08), transparent 60%),radial-gradient(700px 500px at 5% 90%, rgba(242,169,59,.06), transparent 60%)}
+#cronograma .kicker{color:var(--red-2)}
+#cronograma .ghost{color:var(--red)}
+.plan-card{border-color:rgba(229,72,77,.3)}
+.plan-controls{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;margin-bottom:26px}
+.plan-field label{display:block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+input[type=datetime-local]{font:inherit;font-weight:700;color:var(--gold-2);background:var(--pine-900);border:1.5px solid var(--line-strong);border-radius:14px;padding:.7em 1em;color-scheme:dark;transition:.25s}
+input[type=datetime-local]:hover,input[type=datetime-local]:focus{border-color:var(--gold)}
+.ceia-chips{display:flex;gap:8px;flex-wrap:wrap}
+.plan-status{display:inline-flex;align-items:center;gap:.6em;font-weight:700;font-size:.95rem;padding:.6em 1.2em;border-radius:99px;border:1.5px solid var(--line-strong);margin-bottom:20px}
+.plan-status.info{border-color:rgba(94,200,216,.5);background:rgba(94,200,216,.1);color:var(--cyan-2)}
+.plan-status.ok{border-color:rgba(143,209,79,.6);background:rgba(143,209,79,.12);color:var(--green);animation:pulseOk 2s ease-in-out infinite}
+.plan-status.warn{border-color:rgba(242,169,59,.6);background:rgba(242,169,59,.12);color:var(--gold-2)}
+.plan-status.party{border-color:rgba(229,72,77,.6);background:rgba(229,72,77,.12);color:var(--red-2)}
+@keyframes pulseOk{50%{box-shadow:0 0 0 7px rgba(143,209,79,.09)}}
+.cd-label{font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
+.cd-time{font-family:var(--f-display);font-weight:900;font-size:clamp(2.1rem,5.5vw,3.6rem);color:var(--cream);font-variant-numeric:tabular-nums;line-height:1.1;margin-bottom:26px}
+.cd-time i{font-style:normal;font-size:.45em;color:var(--gold);font-family:var(--f-body);font-weight:700;margin:0 .55em 0 .12em}
+.cd-time b{font-weight:900}
+.tl{margin-bottom:8px}
+.tl-track{height:16px;border-radius:99px;background:linear-gradient(90deg,var(--pine-700),rgba(179,32,46,.4));border:1px solid var(--line);position:relative;overflow:hidden}
+.tl-band{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,var(--green-2),var(--gold-2),var(--gold));border-radius:99px;box-shadow:0 0 16px rgba(242,169,59,.55);transition:left .5s var(--ease),width .5s var(--ease)}
+.tl-ends{display:flex;justify-content:space-between;font-size:.76rem;color:var(--faint);margin-top:6px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.tl-ends b{color:var(--red-2)}
+.milestones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+@media(max-width:760px){.milestones{grid-template-columns:1fr}}
+.ms{padding:16px 18px;border-radius:var(--r-md);border:1px solid var(--line);background:var(--card);transition:.3s}
+.ms b{display:flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ms .dot{width:10px;height:10px;border-radius:50%;flex:none}
+.ms-ideal .dot{background:var(--green-2)}.ms-limit .dot{background:var(--gold)}.ms-ceia .dot{background:var(--red)}
+.ms span{font-family:var(--f-display);font-weight:700;font-size:1.15rem;color:var(--cream);font-variant-numeric:tabular-nums}
+.ms.live{border-color:rgba(143,209,79,.55);box-shadow:0 0 24px rgba(143,209,79,.12)}
+.ms.hot{border-color:rgba(242,169,59,.6);box-shadow:0 0 24px rgba(242,169,59,.14)}
+.plan-note{margin-top:22px;font-size:.86rem;color:var(--faint);display:flex;gap:9px;align-items:flex-start}
+.plan-note .ic{width:17px;height:17px;margin-top:3px;color:var(--cyan)}
+
+/* ============ CTA FINAL / FOOTER ============ */
+#salvar{background:radial-gradient(760px 480px at 50% 30%, rgba(242,169,59,.1), transparent 65%);text-align:center}
+.cta-card{max-width:760px;margin-inline:auto;padding:clamp(30px,5vw,56px);border-color:rgba(242,169,59,.35);background:linear-gradient(165deg,rgba(242,169,59,.08),rgba(229,72,77,.05) 60%,rgba(244,235,221,.02))}
+.cta-turkey{width:74px;height:74px;margin:0 auto 16px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold-2),var(--red));color:var(--gold-ink);box-shadow:var(--shadow-gold);transform:rotate(-5deg)}
+.cta-turkey .ic{width:38px;height:38px;stroke-width:2}
+#salvar h2{margin-top:0}
+.cta-text{color:var(--cream-soft);font-size:1.08rem;max-width:52ch;margin:0 auto 8px}
+.cta-hand{font-size:1.9rem;color:var(--green);display:block;margin:10px 0 26px;transform:rotate(-1.5deg)}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;background:rgba(11,18,16,.6)}
+.foot-in{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;font-size:.85rem;color:var(--faint)}
+.foot-in .hand{font-size:1.3rem;color:var(--gold-2)}
+.foot-top{color:var(--muted);font-weight:700;display:inline-flex;gap:.4em;align-items:center}
+.foot-top:hover{color:var(--gold-2)}
+
+/* ============ TOASTS / CONFETTI ============ */
+.toasts{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:100;display:flex;flex-direction:column;gap:10px;align-items:center;width:min(480px,92vw);pointer-events:none}
+.toast{pointer-events:auto;display:flex;align-items:center;gap:11px;background:linear-gradient(135deg,#182B24,#101E19);border:1px solid rgba(242,169,59,.4);border-radius:16px;padding:13px 15px;font-size:.9rem;font-weight:500;box-shadow:0 18px 50px rgba(0,0,0,.55);opacity:0;transform:translateY(16px) scale(.96);transition:.35s var(--ease);width:100%}
+.toast.show{opacity:1;transform:none}
+.toast.hide{opacity:0;transform:translateY(10px) scale(.96)}
+.toast > .ic{color:var(--gold-2);width:20px;height:20px}
+.toast.warn > .ic{color:var(--red-2)}
+.toast span{flex:1}
+.toast-act{font-weight:700;color:var(--gold-2);border:1px solid rgba(242,169,59,.5);padding:.35em .9em;border-radius:99px;font-size:.82rem;transition:.2s;flex:none}
+.toast-act:hover{background:rgba(242,169,59,.15)}
+.toast-x{color:var(--faint);display:grid;place-items:center;width:26px;height:26px;border-radius:8px;flex:none}
+.toast-x:hover{color:var(--cream);background:rgba(244,235,221,.08)}
+.toast-x .ic{width:14px;height:14px}
+.conf{position:fixed;z-index:95;pointer-events:none;animation:confFall var(--t,1.1s) cubic-bezier(.2,.55,.45,1) forwards}
+@keyframes confFall{to{transform:translate(var(--cx),58vh) rotate(var(--rot));opacity:0}}
+
+.print-only{display:none}
+
+/* ============ IMPRESSÃO ============ */
+@media print{
+  :root{--nav-h:0px}
+  body{background:#fff!important;color:#111!important;padding:0;font-size:12.5px}
+  .bg,.grain,.snow,.nav,.marquee-band,.hero-art,.scroll-hint,.toasts,.no-print,.ghost,.viz-card,.controls,.steps-aside,.hero-ctas,.cta-btns,.ceia-chips,.plan-controls,.tl,.cd-time,.cd-label,.plan-status,.hero-badges,.hero-hand,.ing-progress,.step-foot,.equip,.science{display:none!important}
+  section{padding:14px 0;background:none!important}
+  .hero{min-height:0}
+  .card,.sci-card,.res,.ms,.fref,.live-formulas,.step-card{background:#fff!important;border:1px solid #bbb!important;box-shadow:none!important;color:#111!important;break-inside:avoid}
+  h1,h2,h3,h4,.lead,.hero-sub,.step-body p,.ing-name,.res-val,.ms span,.lf code,.lf strong,.fref,.safety,.plan-note,.cta-text,.ing-note,.step-tip,.res-break,.ing-sub,.ms b,.ctrl-head label{color:#111!important}
+  .hero h1 .l2{color:#111;background:none;-webkit-background-clip:initial}
+  .kicker{color:#8a5a00!important}
+  .box{border-color:#555!important;background:#fff!important;box-shadow:none!important;width:16px;height:16px}
+  .box .ic{opacity:0!important}
+  .ing-item input:checked ~ .box .ic{opacity:1!important;color:#111}
+  .ing-item label{padding:5px 6px}
+  .ing-name b{color:#111!important}
+  .results{grid-template-columns:repeat(4,1fr)}
+  .calc-grid,.calc-top,.steps-grid,.ing-grid{display:block}
+  .print-only{display:block;font-weight:700;margin:8px 0;color:#111}
+  .milestones{grid-template-columns:repeat(3,1fr)}
+  .step-card{opacity:1!important}
+  .step-num{background:#eee!important;color:#111!important;border-color:#999!important}
+  .done-ic{display:none!important}
+  a{color:#111}
+  footer{background:none}
+}
+
+/* ============ MOVIMENTO REDUZIDO ============ */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  .reveal,.rise{opacity:1!important;transform:none!important}
+  .hero-art,.au-1{transform:none!important}
+  .marquee-track{animation:none;flex-wrap:wrap}
+}
+</style>
+<noscript><style>.reveal,.rise{opacity:1;transform:none}.no-js-hide{display:none}</style></noscript>
+</head>
+<body>
+
+<!-- ======= SPRITE DE ÍCONES ======= -->
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L19.5 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5H7a2 2 0 0 0-2 2v8"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 13h10v7H7z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="M8.4 10.8l6.8-4M8.4 13.2l6.8 4"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4.5 4v6h6"/><path d="M4.8 10A8 8 0 1 1 6.2 16.4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 5l-2.2-2.2M12 5l2.2-2.2M12 19l-2.2 2.2M12 19l2.2 2.2"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 3h4M11 3v5l-5.5 9A2 2 0 0 0 7.2 20h9.6a2 2 0 0 0 1.7-3L13 8V3M8.5 14h7"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C10 4 5 9 4 20c11-1 16-6 16-16z"/><path d="M4 20C9 15 13 11 17 7"/></symbol>
+    <symbol id="i-blender" viewBox="0 0 24 24"><path d="M8 3h8l-1.2 9H9.2L8 3zM9 5.5h6M10.5 7.5l3 2M13.5 7.5l-3 2M8 15h8l1 4H7l1-4z"/></symbol>
+    <symbol id="i-bucket" viewBox="0 0 24 24"><path d="M5 8h14l-1.6 11a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8L5 8z"/><path d="M7 8a5 5 0 0 1 10 0"/><ellipse cx="17.5" cy="4" rx="1.9" ry="2.4"/><path d="M16.4 6L13.5 9"/></symbol>
+    <symbol id="i-turkey" viewBox="0 0 24 24"><circle cx="9.5" cy="9.5" r="5.5"/><path d="M13.4 13.4L17 17"/><circle cx="18.6" cy="15.4" r="1.7"/><circle cx="15.4" cy="18.6" r="1.7"/><path d="M3.5 20.5c2-1.4 4-1.4 6 0s4 1.4 6 0"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M6.5 7l1 13h9l1-13M10 11l4 5M14 11l-4 5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M11 14h2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3L2.5 20h19L12 3zM12 9.5v5M12 17.3v.2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.2"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6z"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9.5v4l2.5 1.5M9 2h6M12 2v3"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v13M6 11l6 6 6-6"/></symbol>
+  </defs>
+</svg>
+
+<!-- ======= FUNDO ======= -->
+<div class="bg" aria-hidden="true">
+  <div class="aurora au-1"></div><div class="aurora au-2"></div><div class="aurora au-3"></div>
+</div>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ======= NAV ======= -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#topo" aria-label="Salmoura do Bubu — voltar ao topo">
+      <span class="brand-mark"><svg class="ic"><use href="#i-turkey"/></svg></span>
+      <span>Salmoura do Bubu<small>a receita do vídeo</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Seções da receita">
+      <a class="nav-link" href="#ingredientes" data-target="ingredientes">Ingredientes</a>
+      <a class="nav-link" href="#preparo" data-target="preparo">Modo de fazer</a>
+      <a class="nav-link" href="#calculadora" data-target="calculadora">Calculadora</a>
+      <a class="nav-link" href="#cronograma" data-target="cronograma">Cronograma</a>
+    </nav>
+    <div class="nav-right">
+      <span class="nav-chip" id="navChip">🎄 …</span>
+      <button class="icon-btn no-print" id="navPrint" type="button" title="Imprimir / salvar em PDF" aria-label="Imprimir receita"><svg class="ic"><use href="#i-print"/></svg></button>
+      <a class="btn btn-gold btn-sm" href="#calculadora"><svg class="ic"><use href="#i-flask"/></svg><span>Calcular pra minha ave</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ======= HERO ======= -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker hero-kicker rise" style="--d:60ms">A receita do vídeo · peru de ±4 kg</p>
+      <h1 class="rise" style="--d:140ms">SALMOURA<span class="l2">DE NATAL</span></h1>
+      <p class="hero-sub rise" style="--d:240ms">O segredo do <b>Bubu</b> pra um peru absurdamente suculento: uma piscina de sabor com ciência dentro — sal, açúcar, bicarbonato e glutamato na medida exata. <b>24 a 48 horas de geladeira</b> e a ceia nunca mais será a mesma.</p>
+      <span class="hand hero-hand rise" style="--d:320ms">— confia no Bubu! 🤙</span>
+      <div class="hero-badges rise" style="--d:400ms">
+        <span class="pill tag-cyan"><svg class="ic"><use href="#i-drop"/></svg>5 L de base</span>
+        <span class="pill tag-gold"><svg class="ic"><use href="#i-timer"/></svg>24–48 h de geladeira</span>
+        <span class="pill"><svg class="ic"><use href="#i-turkey"/></svg>peru ±4 kg</span>
+        <span class="pill tag-red"><svg class="ic"><use href="#i-spark"/></svg>12 ingredientes</span>
+      </div>
+      <div class="hero-ctas rise" style="--d:480ms">
+        <a class="btn btn-gold" href="#ingredientes">Começar a receita <svg class="ic"><use href="#i-down"/></svg></a>
+        <a class="btn btn-ghost" href="#calculadora"><svg class="ic"><use href="#i-flask"/></svg>Calcular pra minha ave</a>
+      </div>
+      <p class="hero-meta rise" style="--d:560ms"><svg class="ic"><use href="#i-clock"/></svg>±15 min de mão na massa · depois, só paciência e geladeira</p>
+    </div>
+
+    <div class="hero-art rise" style="--d:300ms" aria-hidden="true">
+      <!-- Cena: balde de salmoura com peru submerso -->
+      <svg viewBox="0 0 560 620" role="img" aria-label="Ilustração de um peru dourado submerso num balde de salmoura com aromáticos flutuando">
+        <defs>
+          <radialGradient id="glowGold" cx="50%" cy="45%" r="55%">
+            <stop offset="0%" stop-color="#F2A93B" stop-opacity=".32"/><stop offset="60%" stop-color="#F2A93B" stop-opacity=".08"/><stop offset="100%" stop-color="#F2A93B" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="turkeyGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F7C948"/><stop offset="55%" stop-color="#E8912D"/><stop offset="100%" stop-color="#C96A1B"/>
+          </linearGradient>
+          <linearGradient id="liquidGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1A4A44"/><stop offset="100%" stop-color="#0E2A28"/>
+          </linearGradient>
+          <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#F2A93B" stop-opacity=".30"/><stop offset="55%" stop-color="#F2A93B" stop-opacity="0"/>
+          </linearGradient>
+          <clipPath id="heroLiqClip"><path d="M122,240 L138,532 Q140,548 156,548 L404,548 Q420,548 422,532 L438,240 Z"/></clipPath>
+        </defs>
+
+        <ellipse cx="280" cy="330" rx="252" ry="245" fill="url(#glowGold)"/>
+        <g class="scene-float">
+          <ellipse cx="280" cy="566" rx="182" ry="24" fill="#000" opacity=".4"/>
+          <ellipse cx="280" cy="562" rx="138" ry="16" fill="#000" opacity=".3"/>
+
+          <!-- parede do balde (vidro) -->
+          <path d="M110,168 L130,540 Q132,556 150,556 L410,556 Q428,556 430,540 L450,168 Z" fill="#7FD8C8" opacity=".05"/>
+          <!-- líquido (fundo) -->
+          <path d="M122,240 L138,532 Q140,548 156,548 L404,548 Q420,548 422,532 L438,240 Z" fill="url(#liquidGrad)" opacity=".9"/>
+
+          <!-- peru -->
+          <g>
+            <g transform="rotate(18 210 310)">
+              <ellipse cx="210" cy="310" rx="24" ry="56" fill="url(#turkeyGrad)" stroke="#8A4A12" stroke-width="3"/>
+              <path d="M210 256 L206 232" stroke="#F6EFD9" stroke-width="8" stroke-linecap="round"/>
+              <circle cx="200" cy="226" r="7.5" fill="#FFF6E6" stroke="#D9C9A8" stroke-width="2"/>
+              <circle cx="214" cy="223" r="7.5" fill="#FFF6E6" stroke="#D9C9A8" stroke-width="2"/>
+            </g>
+            <g transform="rotate(-18 350 310)">
+              <ellipse cx="350" cy="310" rx="24" ry="56" fill="url(#turkeyGrad)" stroke="#8A4A12" stroke-width="3"/>
+              <path d="M350 256 L354 232" stroke="#F6EFD9" stroke-width="8" stroke-linecap="round"/>
+              <circle cx="348" cy="222" r="7.5" fill="#FFF6E6" stroke="#D9C9A8" stroke-width="2"/>
+              <circle cx="361" cy="226" r="7.5" fill="#FFF6E6" stroke="#D9C9A8" stroke-width="2"/>
+            </g>
+            <ellipse cx="280" cy="400" rx="112" ry="86" fill="url(#turkeyGrad)" stroke="#8A4A12" stroke-width="3"/>
+            <ellipse cx="252" cy="382" rx="44" ry="30" fill="#FFE9A8" opacity=".32"/>
+            <path d="M186,402 Q206,438 244,444" stroke="#8A4A12" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/>
+            <path d="M374,402 Q354,438 316,444" stroke="#8A4A12" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/>
+          </g>
+
+          <!-- tingimento submerso + brilho -->
+          <path d="M122,240 L138,532 Q140,548 156,548 L404,548 Q420,548 422,532 L438,240 Z" fill="#17423C" opacity=".42"/>
+          <path d="M122,240 L138,532 Q140,548 156,548 L404,548 Q420,548 422,532 L438,240 Z" fill="url(#sheenGrad)" opacity=".5"/>
+          <ellipse cx="280" cy="240" rx="158" ry="24" fill="#1F5A50" opacity=".95" stroke="#7FD8C8" stroke-opacity=".5" stroke-width="2"/>
+
+          <!-- aromáticos flutuando -->
+          <g class="bob" style="--bd:-.6s"><circle cx="205" cy="238" r="15" fill="#F08A24" stroke="#C96A1B" stroke-width="2.5"/><circle cx="205" cy="238" r="9" fill="#F7B267"/><circle cx="205" cy="238" r="3" fill="#F08A24"/></g>
+          <g class="bob" style="--bd:-1.8s"><circle cx="330" cy="246" r="16" fill="#F6EFD9" fill-opacity=".14" stroke="#D9B8E8" stroke-width="2.5"/><circle cx="330" cy="246" r="9" fill="none" stroke="#F4EBDD" stroke-opacity=".8" stroke-width="2"/></g>
+          <g class="bob" style="--bd:-2.7s"><path d="M258 220 q10 4 8 16 q-2 8 -10 8 q-8 0 -9 -9 q-1 -10 11 -15z" fill="#F6EFD9" stroke="#D9C9A8" stroke-width="2"/></g>
+          <g class="bob" style="--bd:-1.1s"><path d="M370 232 q16 -6 24 4 q-4 12 -20 10 q-10 -2 -4 -14z" fill="#E5484D" stroke="#A32633" stroke-width="2"/><path d="M392 232 q6 -6 10 -4" stroke="#57C785" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+          <g class="bob" style="--bd:-3.3s"><rect x="146" y="228" width="36" height="9" rx="4.5" transform="rotate(-12 164 232)" fill="#8FD14F" stroke="#5E9E2E" stroke-width="2"/></g>
+
+          <!-- bolhas -->
+          <g clip-path="url(#heroLiqClip)">
+            <circle class="bub" style="--t:5.4s;--dl:-1s;--dx:8px" cx="205" cy="512" r="4" fill="#BFE8DE" opacity=".55"/>
+            <circle class="bub" style="--t:6.6s;--dl:-3.4s;--dx:-10px" cx="248" cy="522" r="2.6" fill="#BFE8DE" opacity=".5"/>
+            <circle class="bub" style="--t:4.8s;--dl:-2.2s;--dx:6px" cx="292" cy="516" r="5" fill="#BFE8DE" opacity=".55"/>
+            <circle class="bub" style="--t:7.2s;--dl:-.5s;--dx:-7px" cx="330" cy="524" r="3" fill="#BFE8DE" opacity=".5"/>
+            <circle class="bub" style="--t:5.9s;--dl:-4.1s;--dx:12px" cx="368" cy="514" r="4.4" fill="#BFE8DE" opacity=".55"/>
+            <circle class="bub" style="--t:6.2s;--dl:-5s;--dx:-5px" cx="176" cy="520" r="2.4" fill="#BFE8DE" opacity=".45"/>
+            <circle class="bub" style="--t:5.1s;--dl:-2.9s;--dx:9px" cx="402" cy="518" r="2.8" fill="#BFE8DE" opacity=".45"/>
+          </g>
+
+          <!-- régua de litros -->
+          <g stroke="#F4EBDD" stroke-opacity=".5" stroke-width="2">
+            <path d="M414 486 h16"/><path d="M412 425 h16"/><path d="M410 363 h16"/><path d="M408 302 h16"/><path d="M406 240 h16"/>
+          </g>
+          <g fill="#F4EBDD" fill-opacity=".55" font-family="Space Grotesk, sans-serif" font-size="11" text-anchor="end">
+            <text x="408" y="490">1 L</text><text x="406" y="429">2 L</text><text x="404" y="367">3 L</text><text x="402" y="306">4 L</text><text x="400" y="244">5 L</text>
+          </g>
+
+          <!-- parede + alças + boca -->
+          <path d="M110,168 L130,540 Q132,556 150,556 L410,556 Q428,556 430,540 L450,168" fill="none" stroke="#F4EBDD" stroke-opacity=".38" stroke-width="3"/>
+          <path d="M112,196 Q58,250 120,306" fill="none" stroke="#F4EBDD" stroke-opacity=".32" stroke-width="6" stroke-linecap="round"/>
+          <path d="M448,196 Q502,250 440,306" fill="none" stroke="#F4EBDD" stroke-opacity=".32" stroke-width="6" stroke-linecap="round"/>
+          <ellipse cx="280" cy="168" rx="172" ry="26" fill="#0E1B17" stroke="#F4EBDD" stroke-opacity=".45" stroke-width="3"/>
+          <ellipse cx="280" cy="168" rx="150" ry="19" fill="none" stroke="#F4EBDD" stroke-opacity=".14" stroke-width="2"/>
+          <circle cx="200" cy="150" r="3" fill="#FFF" opacity=".8"/><circle cx="300" cy="146" r="2.5" fill="#FFF" opacity=".7"/><circle cx="360" cy="152" r="2" fill="#FFF" opacity=".75"/>
+
+          <!-- etiqueta -->
+          <path d="M452,178 Q470,196 468,222" fill="none" stroke="#F4EBDD" stroke-opacity=".5" stroke-width="2"/>
+          <g transform="rotate(-10 506 243)">
+            <rect x="458" y="214" width="96" height="58" rx="10" fill="#F6EFD9" stroke="#D9C9A8" stroke-width="2"/>
+            <circle cx="468" cy="226" r="4" fill="#0B1210"/>
+            <text x="508" y="243" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="19" fill="#3A2410">24–48h</text>
+            <text x="508" y="260" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="11" fill="#7A5A3A">na geladeira</text>
+          </g>
+
+          <!-- faíscas -->
+          <path class="twinkle" style="--t:3.1s" transform="translate(95 120)" d="M0,-9 L2.2,-2.2 L9,0 L2.2,2.2 L0,9 L-2.2,2.2 L-9,0 L-2.2,-2.2 Z" fill="#F2A93B"/>
+          <path class="twinkle" style="--t:3.8s;--dl:-1.4s" transform="translate(470 95) scale(.8)" d="M0,-9 L2.2,-2.2 L9,0 L2.2,2.2 L0,9 L-2.2,2.2 L-9,0 L-2.2,-2.2 Z" fill="#5EC8D8"/>
+          <path class="twinkle" style="--t:4.4s;--dl:-2.2s" transform="translate(60 380) scale(.65)" d="M0,-9 L2.2,-2.2 L9,0 L2.2,2.2 L0,9 L-2.2,2.2 L-9,0 L-2.2,-2.2 Z" fill="#FF6B6E"/>
+          <path class="twinkle" style="--t:3.5s;--dl:-.8s" transform="translate(515 330) scale(.75)" d="M0,-9 L2.2,-2.2 L9,0 L2.2,2.2 L0,9 L-2.2,2.2 L-9,0 L-2.2,-2.2 Z" fill="#F7C948"/>
+
+          <!-- ramos de pinheiro -->
+          <g transform="translate(88 540) rotate(-15)">
+            <path d="M0,0 Q30,8 62,10" stroke="#3E7A4C" stroke-width="3" fill="none"/>
+            <g stroke-width="2.5" stroke-linecap="round">
+              <path d="M10 2 L4 -10 M10 2 L8 15" stroke="#57C785"/><path d="M20 4 L14 -8 M20 4 L18 17" stroke="#8FD14F"/>
+              <path d="M30 6 L24 -6 M30 6 L28 19" stroke="#57C785"/><path d="M40 8 L34 -4 M40 8 L38 20" stroke="#8FD14F"/>
+            </g>
+            <circle cx="52" cy="4" r="5" fill="#E5484D" stroke="#7E1216"/><circle cx="60" cy="10" r="4.5" fill="#E5484D" stroke="#7E1216"/><circle cx="46" cy="12" r="4" fill="#FF6B6E" stroke="#7E1216"/>
+          </g>
+          <g transform="translate(472 540) rotate(15) scale(-1 1)">
+            <path d="M0,0 Q30,8 62,10" stroke="#3E7A4C" stroke-width="3" fill="none"/>
+            <g stroke-width="2.5" stroke-linecap="round">
+              <path d="M10 2 L4 -10 M10 2 L8 15" stroke="#8FD14F"/><path d="M20 4 L14 -8 M20 4 L18 17" stroke="#57C785"/>
+              <path d="M30 6 L24 -6 M30 6 L28 19" stroke="#8FD14F"/><path d="M40 8 L34 -4 M40 8 L38 20" stroke="#57C785"/>
+            </g>
+            <circle cx="52" cy="4" r="5" fill="#E5484D" stroke="#7E1216"/><circle cx="60" cy="10" r="4.5" fill="#FF6B6E" stroke="#7E1216"/><circle cx="46" cy="12" r="4" fill="#E5484D" stroke="#7E1216"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="scroll-hint no-print" aria-hidden="true">role pra receita<svg class="ic"><use href="#i-down"/></svg></div>
+</section>
+
+<!-- ======= FAIXA ======= -->
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track">
+      <div class="marquee-group"><span>ÁGUA</span><b>✦</b><span>SAL</span><b>✦</b><span>AÇÚCAR</span><b>✦</b><span>BICARBONATO</span><b>✦</b><span>GLUTAMATO</span><b>✦</b><span>CENOURA</span><b>✦</b><span>CEBOLA</span><b>✦</b><span>ALHO</span><b>✦</b><span>PIMENTA DE CHEIRO</span><b>✦</b><span>SALSÃO</span><b>✦</b><span>TEMPERO COMPLETO</span><b>✦</b><span>MAIONESE</span><b>✦</b></div>
+      <div class="marquee-group"><span>ÁGUA</span><b>✦</b><span>SAL</span><b>✦</b><span>AÇÚCAR</span><b>✦</b><span>BICARBONATO</span><b>✦</b><span>GLUTAMATO</span><b>✦</b><span>CENOURA</span><b>✦</b><span>CEBOLA</span><b>✦</b><span>ALHO</span><b>✦</b><span>PIMENTA DE CHEIRO</span><b>✦</b><span>SALSÃO</span><b>✦</b><span>TEMPERO COMPLETO</span><b>✦</b><span>MAIONESE</span><b>✦</b></div>
+    </div>
+  </div>
+</div>
+
+<!-- ======= INGREDIENTES ======= -->
+<section id="ingredientes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="ghost" aria-hidden="true">01</span>
+      <p class="kicker">01 · Mise en place</p>
+      <h2>Separe tudo antes de começar</h2>
+      <p class="lead">Doze itens, duas listas. Vai marcando o que já tá no balcão — o progresso fica salvo no seu navegador, pode sair e voltar.</p>
+    </div>
+
+    <div class="ing-progress reveal no-print" style="--d:80ms">
+      <div class="ing-track" role="progressbar" aria-label="Ingredientes separados" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="ingTrack"><div class="ing-bar" id="ingBar"></div></div>
+      <span class="ing-count" id="ingCount">0 de 12 no balcão</span>
+      <button class="btn btn-ghost btn-sm" id="ingAll" type="button"><svg class="ic"><use href="#i-check"/></svg>Marcar tudo</button>
+      <button class="btn btn-ghost btn-sm" id="ingClear" type="button"><svg class="ic"><use href="#i-reset"/></svg>Limpar</button>
+    </div>
+
+    <div class="ing-grid">
+      <div class="card ing-card reveal" style="--d:120ms">
+        <h3><span class="ing-ic liquid-ic"><svg class="ic"><use href="#i-drop"/></svg></span>A Base Líquida</h3>
+        <p class="ing-sub">a piscina de sabor · 5 itens</p>
+        <ul class="ing-list">
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="agua"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>5 L</b> de água</span><span class="ing-note">a piscina de sabor em pessoa</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="sal"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>260 g</b> de sal</span><span class="ing-note">4% da carne + 2% da água — a matemática lá embaixo</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="acucar"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>130 g</b> de açúcar</span><span class="ing-note">equilibra o sal e ainda ajuda a dourar</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="bic"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>18 g</b> de bicarbonato de sódio</span><span class="ing-flag tag-gold">✨ o segredo da maciez!</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="msg"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>90 g</b> de glutamato</span><span class="ing-flag tag-cyan">👨‍🍳 o famoso toque do chef</span></span></label></li>
+        </ul>
+      </div>
+
+      <div class="card ing-card reveal" style="--d:200ms">
+        <h3><span class="ing-ic aroma-ic"><svg class="ic"><use href="#i-leaf"/></svg></span>Os Aromáticos</h3>
+        <p class="ing-sub">tudo vai pro liquidificador (menos a maionese) · 7 itens</p>
+        <ul class="ing-list">
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="cenoura"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>1</b> cenoura</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="cebola"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>1</b> cebola média</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="alho"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>1</b> cabeça de alho</span><span class="ing-note">cabeça inteira, sem medo</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="pimenta"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>3</b> pimentas de cheiro</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="salsao"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>2</b> talos de salsão</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="tempero"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>2 col. (sopa)</b> de tempero completo</span></span></label></li>
+          <li class="ing-item"><label><input type="checkbox" class="ing-check" data-key="maio"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span class="ing-txt"><span class="ing-name"><b>2 col. (sopa)</b> de maionese</span><span class="ing-flag tag-red hand" style="font-size:1.05rem">confia no Bubu! 🤝</span></span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="equip reveal no-print" style="--d:260ms">
+      <strong>Equipamento:</strong>
+      <span class="pill">🥤 liquidificador</span>
+      <span class="pill">🪣 recipiente grande ou balde limpo exclusivo da cozinha</span>
+      <span class="pill">🛍️ saco plástico resistente (opcional)</span>
+      <span class="pill">❄️ espaço na geladeira</span>
+    </div>
+
+    <div class="science">
+      <div class="sci-card sci-bic reveal" style="--d:120ms"><h4><svg class="ic"><use href="#i-flask"/></svg>Bicarbonato</h4><p>18 g que mudam o jogo: ele ajuda a carne a reter água durante o cozimento. É por isso que o peru sai macio, e não serragem. <b>O segredo da maciez.</b></p></div>
+      <div class="sci-card sci-msg reveal" style="--d:200ms"><h4><svg class="ic"><use href="#i-spark"/></svg>Glutamato</h4><p>Umami puro — o realce de sabor que muito chef usa e não conta. O Bubu contou: 90 g na salmoura, <b>o famoso toque do chef</b>.</p></div>
+      <div class="sci-card sci-mayo reveal" style="--d:280ms"><h4><svg class="ic"><use href="#i-info"/></svg>Maionese?!</h4><p>Sim, duas colheres dentro da salmoura. É o truque do vídeo e ninguém discute com o resultado. <span class="hand">confia no Bubu!</span></p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" role="presentation"></div>
+
+<!-- ======= MODO DE FAZER ======= -->
+<section id="preparo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="ghost" aria-hidden="true">02</span>
+      <p class="kicker">02 · Mão na massa</p>
+      <h2>Modo de fazer</h2>
+      <p class="lead">Cinco passos entre você e o peru mais suculento da ceia. Marque cada um conforme avança — dá pra pausar e voltar depois.</p>
+    </div>
+
+    <div class="steps-grid">
+      <aside class="steps-aside no-print">
+        <div class="card ring-card reveal">
+          <svg class="ring" viewBox="0 0 72 72" aria-hidden="true">
+            <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8FD14F"/><stop offset="60%" stop-color="#F7C948"/><stop offset="100%" stop-color="#F2A93B"/></linearGradient></defs>
+            <circle class="ring-bg" cx="36" cy="36" r="30"/>
+            <circle class="ring-fg" id="ringFg" cx="36" cy="36" r="30"/>
+            <text class="ring-num" id="ringText" x="36" y="42" text-anchor="middle">0/5</text>
+          </svg>
+          <div class="ring-info"><strong>Seu progresso</strong><span id="ringSub">bora começar?</span></div>
+        </div>
+        <div class="card next-card reveal" style="--d:80ms">
+          <p class="kicker">Próximo passo</p>
+          <p class="next-title" id="nextTitle">1 · Bata os aromáticos</p>
+          <button class="btn btn-gold btn-sm" id="nextGo" type="button">Ir pro passo <svg class="ic"><use href="#i-down"/></svg></button>
+        </div>
+        <div class="card fridge-note reveal" style="--d:140ms">
+          <svg class="ic"><use href="#i-snow"/></svg>
+          <span>São <b>24–48 h de geladeira</b> no passo 4. Já deixa as datas redondas: <a href="#cronograma">montar o cronograma da ceia →</a></span>
+        </div>
+        <button class="btn btn-ghost btn-sm reveal" style="--d:200ms" id="stepsReset" type="button"><svg class="ic"><use href="#i-reset"/></svg>Reiniciar passos</button>
+      </aside>
+
+      <div class="steps-list">
+        <article class="card step-card reveal" data-step="1" id="passo-1">
+          <div class="step-num">1<span class="done-ic"><svg class="ic"><use href="#i-check"/></svg></span></div>
+          <div class="step-body">
+            <h3><svg class="ic"><use href="#i-blender"/></svg>Bata os aromáticos</h3>
+            <p>Retire <b>2 xícaras da água</b> e bata no liquidificador com todos os vegetais (cenoura, cebola, alho, pimentas, salsão) e o tempero completo.</p>
+            <p class="step-tip"><svg class="ic"><use href="#i-info"/></svg>As 2 xícaras saem dos 5 L da receita — não é água extra.</p>
+            <div class="step-foot no-print"><button class="step-done" type="button" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>marcar como feito</span></button></div>
+          </div>
+        </article>
+
+        <article class="card step-card reveal" data-step="2" id="passo-2" style="--d:60ms">
+          <div class="step-num">2<span class="done-ic"><svg class="ic"><use href="#i-check"/></svg></span></div>
+          <div class="step-body">
+            <h3><svg class="ic"><use href="#i-bucket"/></svg>Monte a salmoura</h3>
+            <p>Num recipiente grande (ou balde limpo exclusivo pra cozinha), coloque o restante da água e dissolva os secos (<b>sal, açúcar, bicarbonato, glutamato</b>). Misture o tempero batido e a maionese.</p>
+            <p class="step-tip"><svg class="ic"><use href="#i-info"/></svg>Mexa até dissolver tudo antes de o peru entrar na piscina.</p>
+            <div class="step-foot no-print"><button class="step-done" type="button" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>marcar como feito</span></button></div>
+          </div>
+        </article>
+
+        <article class="card step-card reveal" data-step="3" id="passo-3" style="--d:120ms">
+          <div class="step-num">3<span class="done-ic"><svg class="ic"><use href="#i-check"/></svg></span></div>
+          <div class="step-body">
+            <h3><svg class="ic"><use href="#i-turkey"/></svg>Mergulhe o peru</h3>
+            <p>Mergulhe o Peru nessa <b>piscina de sabor!</b> Ele precisa ficar totalmente submerso. Se preferir, use um saco plástico resistente e tire todo o ar.</p>
+            <p class="step-tip"><svg class="ic"><use href="#i-info"/></svg>Um prato pesado por cima ajuda a manter tudo embaixo do líquido.</p>
+            <div class="step-foot no-print"><button class="step-done" type="button" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>marcar como feito</span></button></div>
+          </div>
+        </article>
+
+        <article class="card step-card reveal" data-step="4" id="passo-4" style="--d:180ms">
+          <div class="step-num">4<span class="done-ic"><svg class="ic"><use href="#i-check"/></svg></span></div>
+          <div class="step-body">
+            <h3><svg class="ic"><use href="#i-snow"/></svg>Geladeira: 24 h a 48 h</h3>
+            <p>Leve para a geladeira de <b>24h a 48h</b>.</p>
+            <p class="step-tip"><svg class="ic"><use href="#i-calendar"/></svg>Não sabe quando começar? <a href="#cronograma">O cronograma calcula a janela exata pra você ↓</a></p>
+            <div class="step-foot no-print"><button class="step-done" type="button" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>marcar como feito</span></button></div>
+          </div>
+        </article>
+
+        <article class="card step-card warn-step reveal" data-step="5" id="passo-5" style="--d:240ms">
+          <div class="step-num">5<span class="done-ic"><svg class="ic"><use href="#i-check"/></svg></span></div>
+          <div class="step-body">
+            <h3><svg class="ic"><use href="#i-trash"/></svg>Descarte a marinada</h3>
+            <p><b>Importante:</b> Depois desse tempo, descarte a marinada. Ela já cumpriu a missão dela.</p>
+            <p class="step-tip"><svg class="ic"><use href="#i-alert"/></svg>Salmoura que recebeu ave crua é de uso único — nunca reaproveite.</p>
+            <div class="step-foot no-print"><button class="step-done" type="button" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>marcar como feito</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" role="presentation"></div>
+
+<!-- ======= CALCULADORA ======= -->
+<section id="calculadora">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="ghost" aria-hidden="true">03</span>
+      <p class="kicker">03 · A Matemática do Bubu</p>
+      <h2>Cozinhe com inteligência</h2>
+      <p class="lead">Se você for um <b>demonho estudioso</b> e quiser calcular pra outras quantidades, anota a fórmula percentual — ou só arrasta os controles e deixa que a gente faz a conta.</p>
+    </div>
+
+    <div class="formulas-ref">
+      <div class="fref reveal"><b>Base Proteína</b><em>4% de sal + 2% de açúcar</em> por kg de carne</div>
+      <div class="fref reveal" style="--d:80ms"><b>Base Líquido</b><em>2% de sal + 1% de açúcar</em> por kg de água</div>
+      <div class="fref reveal" style="--d:160ms"><b>Aditivos · peso total = carne + água</b><em>1% de glutamato + 0,2% de bicarbonato</em></div>
+    </div>
+    <p class="math-note reveal"><svg class="ic" style="color:var(--gold-2);margin-top:3px"><use href="#i-spark"/></svg><span>No vídeo, as duas bases se somam: 4 kg de peru + 5 L de água → <b>160 g + 100 g = 260 g de sal</b> e <b>80 g + 50 g = 130 g de açúcar</b>. Bate certinho. <span class="hand">😉</span></span></p>
+
+    <div class="calc-grid">
+      <!-- painel de controles -->
+      <div class="card controls reveal no-print">
+        <h3><svg class="ic"><use href="#i-flask"/></svg>Bancada de cálculo</h3>
+
+        <div class="ctrl">
+          <div class="ctrl-head"><label for="wSlider">Peso da ave</label><span class="ctrl-val"><span id="wVal">4,0</span> <small>kg</small></span></div>
+          <div class="slider-row">
+            <button class="stepper" id="wMinus" type="button" aria-label="Diminuir peso em 0,5 kg"><svg class="ic"><use href="#i-minus"/></svg></button>
+            <input type="range" id="wSlider" min="0.5" max="12" step="0.1" value="4" aria-label="Peso da ave em quilos">
+            <button class="stepper" id="wPlus" type="button" aria-label="Aumentar peso em 0,5 kg"><svg class="ic"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-head"><label for="lSlider">Água</label><span class="ctrl-val"><span id="lVal">5</span> <small>L</small></span></div>
+          <div class="slider-row">
+            <button class="stepper" id="lMinus" type="button" aria-label="Diminuir água em 0,5 L"><svg class="ic"><use href="#i-minus"/></svg></button>
+            <input type="range" id="lSlider" min="1" max="15" step="0.5" value="5" aria-label="Água em litros">
+            <button class="stepper" id="lPlus" type="button" aria-label="Aumentar água em 0,5 L"><svg class="ic"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+
+        <div class="presets" role="group" aria-label="Aves pré-definidas">
+          <button class="preset" type="button" data-w="4" data-l="5">🦃 Peru 4 kg · vídeo</button>
+          <button class="preset" type="button" data-w="1.8" data-l="2">🍗 Frango 1,8 kg</button>
+          <button class="preset" type="button" data-w="3" data-l="4">🐔 Chester 3 kg</button>
+          <button class="preset" type="button" data-w="6" data-l="7">🦃 Peru 6 kg</button>
+        </div>
+
+        <div class="switches">
+          <label class="switch-row"><span>Detalhar carne + água</span><input type="checkbox" id="tDetail" checked><span class="switch"></span></label>
+          <label class="switch-row"><span>Arredondar pra balança de cozinha</span><input type="checkbox" id="tRound"><span class="switch"></span></label>
+        </div>
+
+        <div class="ctrl-actions">
+          <button class="btn btn-ghost btn-sm" id="calcReset" type="button"><svg class="ic"><use href="#i-reset"/></svg>Valores do vídeo</button>
+          <button class="btn btn-gold btn-sm" id="calcCopy" type="button"><svg class="ic"><use href="#i-copy"/></svg>Copiar minha salmoura</button>
+        </div>
+      </div>
+
+      <!-- visual + resultados -->
+      <div class="calc-right">
+        <div class="calc-top">
+          <div class="card viz-card reveal no-print" style="--d:80ms">
+            <svg id="calcViz" viewBox="0 0 300 360" aria-hidden="true">
+              <defs>
+                <linearGradient id="vizGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1A4A44"/><stop offset="100%" stop-color="#0E2A28"/></linearGradient>
+                <linearGradient id="turkeyGrad2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F7C948"/><stop offset="55%" stop-color="#E8912D"/><stop offset="100%" stop-color="#C96A1B"/></linearGradient>
+                <clipPath id="vizClip"><path d="M66,58 L80,324 Q81,328 90,328 L210,328 Q219,328 220,324 L234,58 Z"/></clipPath>
+              </defs>
+              <ellipse cx="150" cy="342" rx="96" ry="10" fill="#000" opacity=".35"/>
+              <path class="vwall" d="M60,50 L74,320 Q75,332 88,332 L212,332 Q225,332 226,320 L240,50" fill="#7FD8C8" fill-opacity=".05" stroke="#F4EBDD" stroke-opacity=".4" stroke-width="3"/>
+              <g clip-path="url(#vizClip)">
+                <rect id="vizLiquid" x="60" y="183" width="180" height="150" fill="url(#vizGrad)" opacity=".92"/>
+                <g id="vizTurkey" transform="translate(150 306)">
+                  <g transform="rotate(16 -26 -66)"><ellipse cx="-26" cy="-66" rx="11" ry="26" fill="url(#turkeyGrad2)" stroke="#8A4A12" stroke-width="2"/><path d="M-26 -92 L-28 -104" stroke="#F6EFD9" stroke-width="5" stroke-linecap="round"/><circle cx="-31" cy="-108" r="4" fill="#FFF6E6"/><circle cx="-24" cy="-109" r="4" fill="#FFF6E6"/></g>
+                  <g transform="rotate(-16 26 -66)"><ellipse cx="26" cy="-66" rx="11" ry="26" fill="url(#turkeyGrad2)" stroke="#8A4A12" stroke-width="2"/><path d="M26 -92 L28 -104" stroke="#F6EFD9" stroke-width="5" stroke-linecap="round"/><circle cx="24" cy="-109" r="4" fill="#FFF6E6"/><circle cx="31" cy="-108" r="4" fill="#FFF6E6"/></g>
+                  <ellipse cx="0" cy="-52" rx="52" ry="44" fill="url(#turkeyGrad2)" stroke="#8A4A12" stroke-width="2.5"/>
+                  <ellipse cx="-13" cy="-60" rx="20" ry="14" fill="#FFE9A8" opacity=".32"/>
+                </g>
+                <rect id="vizOverlay" x="60" y="183" width="180" height="150" fill="#17423C" opacity=".4"/>
+                <circle class="bub" style="--t:5.6s;--dx:6px" cx="115" cy="316" r="2.6" fill="#BFE8DE" opacity=".5"/>
+                <circle class="bub" style="--t:6.8s;--dl:-2.6s;--dx:-6px" cx="165" cy="318" r="3.2" fill="#BFE8DE" opacity=".5"/>
+                <circle class="bub" style="--t:5s;--dl:-4s;--dx:8px" cx="200" cy="315" r="2.2" fill="#BFE8DE" opacity=".45"/>
+              </g>
+              <ellipse id="vizSurface" cx="150" cy="183" rx="82" ry="11" fill="#1F5A50" stroke="#7FD8C8" stroke-opacity=".5" stroke-width="2"/>
+              <g stroke="#F4EBDD" stroke-opacity=".45" stroke-width="2">
+                <path d="M70 262 h13"/><path d="M68 196 h13"/><path d="M66 130 h13"/><path d="M64 64 h13"/>
+              </g>
+              <g fill="#F4EBDD" fill-opacity=".5" font-family="Space Grotesk, sans-serif" font-size="10" text-anchor="start">
+                <text x="87" y="266">4 L</text><text x="85" y="200">8 L</text><text x="83" y="134">12 L</text><text x="81" y="68">16 L</text>
+              </g>
+              <g id="vizLevel" transform="translate(0 183)">
+                <path d="M232 0 h10" stroke="#F2A93B" stroke-width="2"/>
+                <rect x="242" y="-11" width="52" height="22" rx="11" fill="#0B1512" stroke="#F2A93B" stroke-opacity=".7"/>
+                <text id="vizLevelText" x="268" y="4" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="11" fill="#F7C948">5 L</text>
+              </g>
+            </svg>
+            <p class="viz-cap">o nível já conta o deslocamento da ave 🤓</p>
+            <p class="viz-hint" id="vizHint"></p>
+          </div>
+
+          <div class="results" aria-label="Quantidades calculadas">
+            <div class="res res-salt reveal" style="--d:120ms"><div class="res-head"><span class="res-emoji">🧂</span>Sal</div><div class="res-val"><span id="rSalt">260</span><small>g</small></div><span class="res-break" id="bSalt">160 g da carne + 100 g da água</span></div>
+            <div class="res res-sugar reveal" style="--d:180ms"><div class="res-head"><span class="res-emoji">🍬</span>Açúcar</div><div class="res-val"><span id="rSugar">130</span><small>g</small></div><span class="res-break" id="bSugar">80 g da carne + 50 g da água</span></div>
+            <div class="res res-msg reveal" style="--d:240ms"><div class="res-head"><span class="res-emoji">✨</span>Glutamato</div><div class="res-val"><span id="rMsg">90</span><small>g</small></div><span class="res-break" id="bMsg">1% de 9 kg totais</span></div>
+            <div class="res res-bic reveal" style="--d:300ms"><div class="res-head"><span class="res-emoji">🧪</span>Bicarbonato</div><div class="res-val"><span id="rBic">18</span><small>g</small></div><span class="res-break" id="bBic">0,2% de 9 kg totais</span></div>
+          </div>
+        </div>
+
+        <div class="calc-chips reveal" style="--d:120ms">
+          <span class="pill tag-cyan" id="chipTotal">⚖️ peso total: 9 kg</span>
+          <span class="pill tag-gold" id="chipBucket">🪣 recipiente: ≥ 10 L</span>
+          <span class="pill video-badge" id="chipVideo">✓ confere com o vídeo: 260 · 130 · 90 · 18</span>
+          <span class="pill over-badge" id="chipOver" hidden>🚨 passa de 16 L — usa um balde bem grande!</span>
+        </div>
+
+        <div class="live-formulas reveal" style="--d:180ms" aria-hidden="true">
+          <div class="lf"><b>sal</b><code id="fSalt">4% × 4 kg + 2% × 5 kg</code><strong id="fSaltR">= 260 g</strong></div>
+          <div class="lf"><b>açúcar</b><code id="fSugar">2% × 4 kg + 1% × 5 kg</code><strong id="fSugarR">= 130 g</strong></div>
+          <div class="lf"><b>glutamato</b><code id="fMsg">1% × (4 + 5) kg</code><strong id="fMsgR">= 90 g</strong></div>
+          <div class="lf"><b>bicarbonato</b><code id="fBic">0,2% × (4 + 5) kg</code><strong id="fBicR">= 18 g</strong></div>
+        </div>
+        <p class="print-only" id="printSummary"></p>
+        <p class="sr-only" aria-live="polite" id="calcSpeak"></p>
+
+        <div class="safety reveal" style="--d:240ms"><svg class="ic"><use href="#i-info"/></svg><span>Regras de ouro: ave <b>descongelada</b> antes de entrar na salmoura, geladeira sempre a <b>≤ 5 °C</b>, e a marinada é <b>descartada</b> depois — uso único, sem reaproveitamento.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" role="presentation"></div>
+
+<!-- ======= CRONOGRAMA ======= -->
+<section id="cronograma">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="ghost" aria-hidden="true">04</span>
+      <p class="kicker">04 · Planejamento</p>
+      <h2>Pra não chorar no dia 24</h2>
+      <p class="lead">Escolhe quando o peru vai pra mesa. A gente calcula a janela exata da salmoura (24–48 h antes) e fica de olho no relógio por você.</p>
+    </div>
+
+    <div class="card plan-card reveal">
+      <div class="plan-controls no-print">
+        <div class="plan-field">
+          <label for="ceiaInput">🎄 Quando o peru vai pra mesa?</label>
+          <input type="datetime-local" id="ceiaInput" value="2026-12-24T21:00">
+        </div>
+        <div class="ceia-chips">
+          <button class="preset ceia-chip" type="button" data-kind="ceia">Ceia 24/12 · 21h</button>
+          <button class="preset ceia-chip" type="button" data-kind="almoco">Almoço 25/12 · 12h</button>
+        </div>
+      </div>
+
+      <div class="plan-status info" id="planStatus">🕐 calculando…</div>
+      <p class="cd-label" id="cdLabel">faltam pro início ideal da salmoura</p>
+      <div class="cd-time" id="cdTime" aria-live="off"><b>–</b><i>d</i><b>–</b><i>h</i><b>–</b><i>m</i><b>–</b><i>s</i></div>
+
+      <div class="tl" id="tlWrap">
+        <div class="tl-track"><div class="tl-band" id="tlBand" style="left:30%;width:35%"></div></div>
+        <div class="tl-ends"><span>← agora</span><b id="tlEnd">ceia 🎄</b></div>
+      </div>
+
+      <div class="milestones">
+        <div class="ms ms-ideal" id="cardIdeal"><b><span class="dot"></span>Início ideal · 48 h antes</b><span id="mIdeal">—</span></div>
+        <div class="ms ms-limit" id="cardLimit"><b><span class="dot"></span>Limite · 24 h antes</b><span id="mLimit">—</span></div>
+        <div class="ms ms-ceia"><b><span class="dot"></span>Peru na mesa</b><span id="mCeia">—</span></div>
+      </div>
+
+      <p class="plan-note"><svg class="ic"><use href="#i-snow"/></svg><span>Entre 48 h e 24 h antes é a janela perfeita. Menos de 24 h ainda salva, mas o sabor não penetra igual. E lembra: o tempo todo dentro da geladeira.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ======= CTA FINAL ======= -->
+<section id="salvar">
+  <div class="wrap">
+    <div class="card cta-card reveal">
+      <div class="cta-turkey"><svg class="ic"><use href="#i-turkey"/></svg></div>
+      <p class="kicker" style="color:var(--gold);justify-content:center;display:flex">Último recado do Bubu</p>
+      <h2>Salva esse post agora</h2>
+      <p class="cta-text">Salva esse post agora pra não chorar no dia 24! E marca aqui aquele @ que precisa urgente aprender a cozinhar com inteligência. 👇</p>
+      <span class="hand cta-hand">confia no Bubu — e boas festas! 🎄</span>
+      <div class="cta-btns no-print">
+        <button class="btn btn-gold" id="copyRecipe" type="button"><svg class="ic"><use href="#i-copy"/></svg>Copiar receita completa</button>
+        <button class="btn btn-ghost" id="printBtn" type="button"><svg class="ic"><use href="#i-print"/></svg>Imprimir / PDF</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button"><svg class="ic"><use href="#i-share"/></svg>Compartilhar</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>🦃 Salmoura de Natal do Bubu — transcrita do vídeo, com carinho e matemática.</span>
+    <span class="hand">feito com 🧡 e 🧪 pra ceia</span>
+    <a class="foot-top" href="#topo">voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+/* ---------- utilitários ---------- */
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nf0 = new Intl.NumberFormat('pt-BR',{maximumFractionDigits:0});
+const nf1 = new Intl.NumberFormat('pt-BR',{maximumFractionDigits:1});
+const nfW = new Intl.NumberFormat('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1});
+const fmtG = v => nf1.format(v);
+const clamp = (v,a,b)=>Math.min(b,Math.max(a,v));
+const pad = n => String(n).padStart(2,'0');
+const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const DIA = ['dom','seg','ter','qua','qui','sex','sáb'];
+const fmtDT = d => `${DIA[d.getDay()]}, ${pad(d.getDate())} ${MES[d.getMonth()]} · ${pad(d.getHours())}h${pad(d.getMinutes())}`;
+const store = {
+  get(k,f){ try{ const v=localStorage.getItem('bubu.v1.'+k); return v===null?f:JSON.parse(v);}catch(e){return f;} },
+  set(k,v){ try{ localStorage.setItem('bubu.v1.'+k, JSON.stringify(v)); }catch(e){} }
+};
+
+/* ---------- estado ---------- */
+const state = {
+  ing: new Set(store.get('ing',[])),
+  steps: new Set(store.get('steps',[])),
+  calc: Object.assign({w:4,l:5,detail:true,round:false}, store.get('calc',{})),
+  ceia: store.get('ceia', null)
+};
+state.calc.w = clamp(Math.round(state.calc.w*10)/10, .5, 12);
+state.calc.l = clamp(Math.round(state.calc.l*2)/2, 1, 15);
+
+/* default da ceia: próximo dia 24/12 às 21h */
+function defaultCeia(kind){
+  const now = new Date(); let y = now.getFullYear();
+  let d = kind==='almoco' ? new Date(y,11,25,12,0,0) : new Date(y,11,24,21,0,0);
+  if(d <= now) d = kind==='almoco' ? new Date(y+1,11,25,12,0,0) : new Date(y+1,11,24,21,0,0);
+  return d;
+}
+const toLocalInput = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+if(!state.ceia) state.ceia = toLocalInput(defaultCeia('ceia'));
+
+/* ---------- toasts ---------- */
+const toastBox = $('#toasts');
+function toast(msg, opts){
+  opts = opts||{};
+  const t = document.createElement('div');
+  t.className = 'toast'+(opts.tone?' '+opts.tone:'');
+  const ic = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  ic.setAttribute('class','ic');
+  ic.innerHTML = `<use href="#i-${opts.icon||'check'}"/>`;
+  const sp = document.createElement('span'); sp.textContent = msg;
+  t.appendChild(ic); t.appendChild(sp);
+  let tm;
+  const dismiss = ()=>{ clearTimeout(tm); t.classList.remove('show'); t.classList.add('hide'); setTimeout(()=>t.remove(),320); };
+  if(opts.action){
+    const b = document.createElement('button'); b.type='button'; b.className='toast-act'; b.textContent=opts.action.label;
+    b.addEventListener('click',()=>{ opts.action.fn(); dismiss(); });
+    t.appendChild(b);
+  }
+  const x = document.createElement('button'); x.type='button'; x.className='toast-x'; x.setAttribute('aria-label','fechar aviso');
+  x.innerHTML = '<svg class="ic"><use href="#i-x"/></svg>';
+  x.addEventListener('click',dismiss);
+  t.appendChild(x);
+  toastBox.appendChild(t);
+  while(toastBox.children.length>3) toastBox.firstChild.remove();
+  requestAnimationFrame(()=>t.classList.add('show'));
+  tm = setTimeout(dismiss, opts.action?6500:3800);
+}
+
+/* ---------- confetti ---------- */
+function confetti(origin){
+  if(RM || !origin) return;
+  const r = origin.getBoundingClientRect();
+  const cx = r.left + r.width/2, cy = r.top + r.height/2;
+  const colors = ['#F2A93B','#F7C948','#E5484D','#8FD14F','#5EC8D8','#F4EBDD'];
+  for(let i=0;i<26;i++){
+    const s = document.createElement('i'); s.className='conf';
+    const sz = 5+Math.random()*6;
+    s.style.cssText = `left:${cx}px;top:${cy}px;width:${sz}px;height:${sz*(Math.random()>.5?1:.5)}px;background:${colors[i%colors.length]};border-radius:${Math.random()>.5?'50%':'2px'};--cx:${(Math.random()*2-1)*170}px;--rot:${(Math.random()*2-1)*560}deg;--t:${(.9+Math.random()*.6).toFixed(2)}s`;
+    document.body.appendChild(s);
+    s.addEventListener('animationend',()=>s.remove());
+    setTimeout(()=>s.remove(),1800);
+  }
+}
+
+/* ---------- cópia ---------- */
+async function copyText(t){
+  try{ await navigator.clipboard.writeText(t); return true; }
+  catch(e){
+    try{
+      const ta=document.createElement('textarea'); ta.value=t;
+      ta.style.cssText='position:fixed;opacity:0;top:0;left:0';
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      const ok=document.execCommand('copy'); ta.remove(); return ok;
+    }catch(_){ return false; }
+  }
+}
+
+/* ---------- nav: altura, spy, scroll var ---------- */
+const nav = $('#nav');
+function navH(){ document.documentElement.style.setProperty('--nav-h', nav.offsetHeight+'px'); }
+navH(); window.addEventListener('resize', navH);
+
+const navLinks = $$('.nav-link');
+navLinks.forEach(a=>a.addEventListener('click',()=>{
+  navLinks.forEach(x=>x.classList.toggle('active', x===a));
+}));
+if('IntersectionObserver' in window){
+  const spy = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){
+      navLinks.forEach(x=>x.classList.toggle('active', x.dataset.target===e.target.id));
+    }});
+  },{rootMargin:'-42% 0px -52% 0px',threshold:0});
+  ['ingredientes','preparo','calculadora','cronograma'].forEach(id=>{ const el=document.getElementById(id); if(el) spy.observe(el); });
+}
+let ticking=false;
+function onScroll(){
+  if(ticking) return; ticking=true;
+  requestAnimationFrame(()=>{
+    if(!RM) document.documentElement.style.setProperty('--scrollY', String(window.scrollY));
+    ticking=false;
+  });
+}
+window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+/* ---------- reveals ---------- */
+const revealEls = $$('.reveal');
+if('IntersectionObserver' in window && !RM){
+  const ro = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); } });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  revealEls.forEach(el=>ro.observe(el));
+}else{ revealEls.forEach(el=>el.classList.add('in')); }
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add('loaded')));
+
+/* ---------- neve ---------- */
+if(!RM){
+  const snow = $('#snow');
+  for(let i=0;i<34;i++){
+    const f=document.createElement('i');
+    const sz=(1.6+Math.random()*2.6).toFixed(1);
+    f.style.cssText=`left:${(Math.random()*100).toFixed(1)}%;width:${sz}px;height:${sz}px;opacity:${(.15+Math.random()*.35).toFixed(2)};--t:${(9+Math.random()*14).toFixed(1)}s;--dl:${(-Math.random()*22).toFixed(1)}s;--sx:${((Math.random()*2-1)*60).toFixed(0)}px`;
+    snow.appendChild(f);
+  }
+}
+
+/* ---------- ingredientes ---------- */
+const ingChecks = $$('.ing-check');
+const ING_TOTAL = ingChecks.length;
+const ingBar=$('#ingBar'), ingCount=$('#ingCount'), ingTrack=$('#ingTrack');
+function renderIng(celebrateFrom){
+  let n=0;
+  ingChecks.forEach(c=>{ c.checked = state.ing.has(c.dataset.key); if(c.checked) n++; });
+  ingBar.style.width = (n/ING_TOTAL*100)+'%';
+  ingCount.textContent = `${n} de ${ING_TOTAL} no balcão`;
+  ingTrack.setAttribute('aria-valuenow', n);
+  if(n===ING_TOTAL && celebrateFrom!==undefined && celebrateFrom<ING_TOTAL){
+    toast('Balcão completo! Bora pro modo de fazer 🦃',{icon:'spark'});
+    confetti(ingTrack);
+  }
+}
+ingChecks.forEach(c=>c.addEventListener('change',()=>{
+  const prev = state.ing.size;
+  if(c.checked) state.ing.add(c.dataset.key); else state.ing.delete(c.dataset.key);
+  store.set('ing',[...state.ing]);
+  renderIng(prev);
+}));
+$('#ingAll').addEventListener('click',()=>{
+  const prev = state.ing.size;
+  ingChecks.forEach(c=>state.ing.add(c.dataset.key));
+  store.set('ing',[...state.ing]); renderIng(prev);
+});
+$('#ingClear').addEventListener('click',()=>{
+  if(state.ing.size===0){ toast('A lista já tá zerada 😉',{icon:'info'}); return; }
+  const backup=[...state.ing];
+  state.ing.clear(); store.set('ing',[]); renderIng();
+  toast('Lista de ingredientes limpa.',{icon:'reset',action:{label:'desfazer',fn:()=>{ state.ing=new Set(backup); store.set('ing',backup); renderIng(); }}});
+});
+renderIng();
+
+/* ---------- passos ---------- */
+const stepCards = $$('.step-card');
+const STEP_TITLES = ['Bata os aromáticos','Monte a salmoura','Mergulhe o peru','Geladeira: 24–48 h','Descarte a marinada'];
+const ringFg=$('#ringFg'), ringText=$('#ringText'), ringSub=$('#ringSub'), nextTitle=$('#nextTitle'), nextGo=$('#nextGo');
+const RING_C = 188.5;
+let nextStepNum = 1;
+function renderSteps(celebrate){
+  let n=0;
+  stepCards.forEach(card=>{
+    const num=+card.dataset.step, done=state.steps.has(num);
+    card.classList.toggle('done',done);
+    const btn=card.querySelector('.step-done');
+    btn.setAttribute('aria-pressed',done);
+    btn.querySelector('span').textContent = done?'concluído ✓':'marcar como feito';
+    if(done) n++;
+  });
+  ringFg.style.strokeDashoffset = RING_C*(1-n/5);
+  ringText.textContent = n+'/5';
+  ringSub.textContent = n===0?'bora começar?':n===5?'salmoura pronta! 🎉':'segue o baile…';
+  const first = [1,2,3,4,5].find(x=>!state.steps.has(x));
+  if(first){ nextStepNum=first; nextTitle.textContent=`${first} · ${STEP_TITLES[first-1]}`; nextGo.hidden=false; }
+  else { nextTitle.textContent='Tudo pronto — geladeira e paciência ❄️'; nextGo.hidden=true; }
+  if(n===5 && celebrate){ toast('Salmoura pronta! Agora é geladeira e paciência ❄️',{icon:'snow'}); confetti($('.ring-card')); }
+}
+stepCards.forEach(card=>{
+  card.querySelector('.step-done').addEventListener('click',()=>{
+    const num=+card.dataset.step, was=state.steps.size;
+    if(state.steps.has(num)) state.steps.delete(num); else state.steps.add(num);
+    store.set('steps',[...state.steps]);
+    renderSteps(state.steps.size>was);
+  });
+});
+nextGo.addEventListener('click',()=>{
+  const el=document.getElementById('passo-'+nextStepNum);
+  if(el) el.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});
+});
+$('#stepsReset').addEventListener('click',()=>{
+  if(state.steps.size===0){ toast('Nenhum passo marcado ainda 😉',{icon:'info'}); return; }
+  const backup=[...state.steps];
+  state.steps.clear(); store.set('steps',[]); renderSteps(false);
+  toast('Passos reiniciados.',{icon:'reset',action:{label:'desfazer',fn:()=>{ state.steps=new Set(backup); store.set('steps',backup); renderSteps(false); }}});
+});
+renderSteps(false);
+
+/* ---------- calculadora ---------- */
+const wSlider=$('#wSlider'), lSlider=$('#lSlider'), wVal=$('#wVal'), lVal=$('#lVal');
+const tDetail=$('#tDetail'), tRound=$('#tRound');
+const presets=$$('.presets .preset');
+const els={
+  salt:$('#rSalt'),sugar:$('#rSugar'),msg:$('#rMsg'),bic:$('#rBic'),
+  bSalt:$('#bSalt'),bSugar:$('#bSugar'),bMsg:$('#bMsg'),bBic:$('#bBic'),
+  fSalt:$('#fSalt'),fSugar:$('#fSugar'),fMsg:$('#fMsg'),fBic:$('#fBic'),
+  fSaltR:$('#fSaltR'),fSugarR:$('#fSugarR'),fMsgR:$('#fMsgR'),fBicR:$('#fBicR'),
+  chipTotal:$('#chipTotal'),chipBucket:$('#chipBucket'),chipVideo:$('#chipVideo'),chipOver:$('#chipOver'),
+  viz:$('#calcViz'),vizLiquid:$('#vizLiquid'),vizOverlay:$('#vizOverlay'),vizSurface:$('#vizSurface'),
+  vizTurkey:$('#vizTurkey'),vizLevel:$('#vizLevel'),vizLevelText:$('#vizLevelText'),vizHint:$('#vizHint'),
+  speak:$('#calcSpeak'),printSummary:$('#printSummary')
+};
+function sliderFill(sl){
+  const p=(sl.value-sl.min)/(sl.max-sl.min)*100;
+  sl.style.setProperty('--p',p+'%');
+}
+function tween(el,to){
+  const from = el._v===undefined?to:el._v;
+  el._v = to;
+  if(el._raf) cancelAnimationFrame(el._raf);
+  if(RM || from===to){ el.textContent=fmtG(to); return; }
+  const t0=performance.now(), dur=220;
+  const step=t=>{
+    const k=clamp((t-t0)/dur,0,1), e=1-Math.pow(1-k,3);
+    el.textContent=fmtG(from+(to-from)*e);
+    if(k<1) el._raf=requestAnimationFrame(step); else { el.textContent=fmtG(to); el._raf=null; }
+  };
+  el._raf=requestAnimationFrame(step);
+  const val=el.closest('.res-val');
+  if(val){ val.classList.remove('pop'); void val.offsetWidth; val.classList.add('pop'); }
+}
+function compute(){
+  const w=state.calc.w, l=state.calc.l, total=w+l;
+  const ex={
+    salt: .04*w*1000 + .02*l*1000,
+    sugar:.02*w*1000 + .01*l*1000,
+    msg:  .01*total*1000,
+    bic:  .002*total*1000
+  };
+  const shown = state.calc.round ? {
+    salt: Math.round(ex.salt/5)*5,
+    sugar:Math.round(ex.sugar/5)*5,
+    msg:  Math.round(ex.msg),
+    bic:  Math.round(ex.bic*2)/2
+  } : {
+    salt:Math.round(ex.salt*10)/10, sugar:Math.round(ex.sugar*10)/10,
+    msg:Math.round(ex.msg*10)/10, bic:Math.round(ex.bic*10)/10
+  };
+  return {w,l,total,ex,shown};
+}
+let lastCalc=null;
+function renderCalc(){
+  const c=compute(); lastCalc=c;
+  const {w,l,total,ex,shown}=c;
+  wSlider.value=w; lSlider.value=l; sliderFill(wSlider); sliderFill(lSlider);
+  wVal.textContent=nfW.format(w); lVal.textContent=nf1.format(l);
+  tDetail.checked=state.calc.detail; tRound.checked=state.calc.round;
+  const approx=k=>state.calc.round && shown[k]!==Math.round(ex[k]*10)/10 ? '≈ ':'';
+  tween(els.salt,shown.salt); tween(els.sugar,shown.sugar); tween(els.msg,shown.msg); tween(els.bic,shown.bic);
+  els.salt.textContent=approx('salt')+fmtG(shown.salt);
+  els.sugar.textContent=approx('sugar')+fmtG(shown.sugar);
+  els.msg.textContent=approx('msg')+fmtG(shown.msg);
+  els.bic.textContent=approx('bic')+fmtG(shown.bic);
+  const bd=state.calc.detail;
+  els.bSalt.hidden=els.bSugar.hidden=els.bMsg.hidden=els.bBic.hidden=!bd;
+  els.bSalt.textContent=`${fmtG(.04*w*1000)} g da carne + ${fmtG(.02*l*1000)} g da água`;
+  els.bSugar.textContent=`${fmtG(.02*w*1000)} g da carne + ${fmtG(.01*l*1000)} g da água`;
+  els.bMsg.textContent=`1% de ${nf1.format(total)} kg totais`;
+  els.bBic.textContent=`0,2% de ${nf1.format(total)} kg totais`;
+  els.fSalt.textContent=`4% × ${nf1.format(w)} kg + 2% × ${nf1.format(l)} kg`;
+  els.fSugar.textContent=`2% × ${nf1.format(w)} kg + 1% × ${nf1.format(l)} kg`;
+  els.fMsg.textContent=`1% × (${nf1.format(w)} + ${nf1.format(l)}) kg`;
+  els.fBic.textContent=`0,2% × (${nf1.format(w)} + ${nf1.format(l)}) kg`;
+  els.fSaltR.textContent=`= ${approx('salt')}${fmtG(shown.salt)} g`;
+  els.fSugarR.textContent=`= ${approx('sugar')}${fmtG(shown.sugar)} g`;
+  els.fMsgR.textContent=`= ${approx('msg')}${fmtG(shown.msg)} g`;
+  els.fBicR.textContent=`= ${approx('bic')}${fmtG(shown.bic)} g`;
+  els.chipTotal.textContent=`⚖️ peso total: ${nf1.format(total)} kg`;
+  els.chipBucket.textContent=`🪣 recipiente: ≥ ${Math.ceil(total*1.1)} L`;
+  els.chipVideo.hidden=!(w===4&&l===5);
+  presets.forEach(p=>p.classList.toggle('on', +p.dataset.w===w && +p.dataset.l===l));
+  /* viz */
+  const level=l+w*.95, frac=Math.min(level/16,.96);
+  const sy=328-frac*264;
+  els.vizLiquid.setAttribute('y',sy); els.vizLiquid.setAttribute('height',332-sy);
+  els.vizOverlay.setAttribute('y',sy); els.vizOverlay.setAttribute('height',332-sy);
+  els.vizSurface.setAttribute('cy',sy);
+  const s=.5+.5*Math.sqrt(w/4);
+  els.vizTurkey.setAttribute('transform',`translate(150 306) scale(${s.toFixed(3)})`);
+  els.vizLevel.setAttribute('transform',`translate(0 ${sy.toFixed(1)})`);
+  els.vizLevelText.textContent=nf1.format(l)+' L';
+  const over=level>16;
+  els.viz.classList.toggle('overflow',over);
+  els.chipOver.hidden=!over;
+  const bodyTop=306-96*s;
+  if(over){ els.vizHint.textContent='aqui transbordaria — balde maior! 🪣'; els.vizHint.className='viz-hint bad'; }
+  else if(sy>bodyTop+6){ els.vizHint.textContent='a ave não fica submersa — aumenta a água 💧'; els.vizHint.className='viz-hint bad'; }
+  else { els.vizHint.textContent='peru totalmente submerso ✓'; els.vizHint.className='viz-hint'; }
+  els.printSummary.textContent=`Adaptação atual — ave ${nf1.format(w)} kg + água ${nf1.format(l)} L: sal ${fmtG(shown.salt)} g · açúcar ${fmtG(shown.sugar)} g · glutamato ${fmtG(shown.msg)} g · bicarbonato ${fmtG(shown.bic)} g (recipiente ≥ ${Math.ceil(total*1.1)} L).`;
+  store.set('calc',state.calc);
+}
+function calcSpeak(){
+  const c=lastCalc||compute();
+  els.speak.textContent=`Para ${nf1.format(c.w)} kg de ave e ${nf1.format(c.l)} litros de água: sal ${fmtG(c.shown.salt)} gramas, açúcar ${fmtG(c.shown.sugar)} gramas, glutamato ${fmtG(c.shown.msg)} gramas, bicarbonato ${fmtG(c.shown.bic)} gramas.`;
+}
+wSlider.addEventListener('input',()=>{ state.calc.w=clamp(Math.round(parseFloat(wSlider.value)*10)/10,.5,12); renderCalc(); });
+lSlider.addEventListener('input',()=>{ state.calc.l=clamp(Math.round(parseFloat(lSlider.value)*2)/2,1,15); renderCalc(); });
+wSlider.addEventListener('change',calcSpeak); lSlider.addEventListener('change',calcSpeak);
+$('#wMinus').addEventListener('click',()=>{ state.calc.w=clamp(Math.round((state.calc.w-.5)*10)/10,.5,12); renderCalc(); calcSpeak(); });
+$('#wPlus').addEventListener('click',()=>{ state.calc.w=clamp(Math.round((state.calc.w+.5)*10)/10,.5,12); renderCalc(); calcSpeak(); });
+$('#lMinus').addEventListener('click',()=>{ state.calc.l=clamp(Math.round((state.calc.l-.5)*2)/2,1,15); renderCalc(); calcSpeak(); });
+$('#lPlus').addEventListener('click',()=>{ state.calc.l=clamp(Math.round((state.calc.l+.5)*2)/2,1,15); renderCalc(); calcSpeak(); });
+presets.forEach(p=>p.addEventListener('click',()=>{ state.calc.w=+p.dataset.w; state.calc.l=+p.dataset.l; renderCalc(); calcSpeak(); }));
+tDetail.addEventListener('change',()=>{ state.calc.detail=tDetail.checked; renderCalc(); });
+tRound.addEventListener('change',()=>{ state.calc.round=tRound.checked; renderCalc(); toast(tRound.checked?'Totais arredondados pra balança de cozinha ⚖️':'Valores exatos de volta 🧪',{icon:'flask'}); });
+$('#calcReset').addEventListener('click',()=>{
+  const prev={w:state.calc.w,l:state.calc.l};
+  if(prev.w===4&&prev.l===5){ toast('Já tá nos valores do vídeo 😉',{icon:'info'}); return; }
+  state.calc.w=4; state.calc.l=5; renderCalc(); calcSpeak();
+  toast('De volta ao peru de 4 kg + 5 L do vídeo.',{icon:'reset',action:{label:'desfazer',fn:()=>{ state.calc.w=prev.w; state.calc.l=prev.l; renderCalc(); }}});
+});
+function calcCopyText(){
+  const c=lastCalc||compute();
+  return [
+    '🧮 SALMOURA DO BUBU — minha adaptação',
+    `Ave: ${nf1.format(c.w)} kg · Água: ${nf1.format(c.l)} L · Peso total: ${nf1.format(c.total)} kg`,
+    `Sal: ${fmtG(c.shown.salt)} g · Açúcar: ${fmtG(c.shown.sugar)} g · Glutamato: ${fmtG(c.shown.msg)} g · Bicarbonato: ${fmtG(c.shown.bic)} g`,
+    `Recipiente sugerido: ≥ ${Math.ceil(c.total*1.1)} L`,
+    'Aromáticos (do vídeo): 1 cenoura, 1 cebola média, 1 cabeça de alho, 3 pimentas de cheiro, 2 talos de salsão, 2 col. sopa de tempero completo, 2 col. sopa de maionese.',
+    'Fórmulas: sal = 4%/kg carne + 2%/kg água · açúcar = 2%/kg carne + 1%/kg água · glutamato = 1% do total · bicarbonato = 0,2% do total.',
+    'Geladeira 24–48 h · descarte a marinada depois. Confia no Bubu! 🦃'
+  ].join('\n');
+}
+$('#calcCopy').addEventListener('click',async()=>{
+  const ok=await copyText(calcCopyText());
+  toast(ok?'Sua salmoura copiada! Cola no bloco de notas 📋':'Não consegui copiar — seleciona e copia na mão 😅',{icon:ok?'copy':'alert',tone:ok?'':'warn'});
+});
+renderCalc();
+
+/* ---------- cronograma ---------- */
+const ceiaInput=$('#ceiaInput'), planStatus=$('#planStatus'), cdLabel=$('#cdLabel'), cdTime=$('#cdTime');
+const tlWrap=$('#tlWrap'), tlBand=$('#tlBand'), tlEnd=$('#tlEnd');
+const mIdeal=$('#mIdeal'), mLimit=$('#mLimit'), mCeia=$('#mCeia');
+const cardIdeal=$('#cardIdeal'), cardLimit=$('#cardLimit');
+const navChip=$('#navChip');
+ceiaInput.value=state.ceia;
+function parseCeia(){ const d=new Date(ceiaInput.value); return isNaN(d.getTime())?null:d; }
+function cdHTML(ms){
+  const s=Math.max(0,Math.floor(ms/1000));
+  const d=Math.floor(s/86400), h=Math.floor(s%86400/3600), m=Math.floor(s%3600/60), sec=s%60;
+  return `<b>${pad(d)}</b><i>d</i><b>${pad(h)}</b><i>h</i><b>${pad(m)}</b><i>m</i><b>${pad(sec)}</b><i>s</i>`;
+}
+function renderPlan(){
+  const ceia=parseCeia(), now=new Date();
+  cardIdeal.classList.remove('live'); cardLimit.classList.remove('hot');
+  if(!ceia){
+    planStatus.className='plan-status info'; planStatus.textContent='👆 escolhe a data da ceia aí em cima';
+    cdLabel.textContent=''; cdTime.innerHTML='<b>–</b>'; tlWrap.hidden=true;
+    mIdeal.textContent=mLimit.textContent=mCeia.textContent='—';
+    navChip.textContent='🎄 define a ceia';
+    return;
+  }
+  const ideal=new Date(ceia.getTime()-48*3600e3), limit=new Date(ceia.getTime()-24*3600e3);
+  mIdeal.textContent=fmtDT(ideal); mLimit.textContent=fmtDT(limit); mCeia.textContent=fmtDT(ceia);
+  tlEnd.textContent='ceia · '+fmtDT(ceia)+' 🎄';
+  const diff=ceia-now;
+  /* chip da nav */
+  if(diff<=0) navChip.textContent='🎄 feliz Natal!';
+  else{
+    const dd=Math.floor(diff/86400e3), hh=Math.floor(diff%86400e3/3600e3);
+    navChip.textContent = dd>0?`🎄 ${dd}d ${hh}h p/ ceia`:`🎄 ${hh}h p/ ceia`;
+  }
+  if(diff<=0){
+    planStatus.className='plan-status party'; planStatus.textContent='🎄 essa ceia já passou — bora planejar a próxima?';
+    cdLabel.textContent=''; cdTime.innerHTML='<b>🎄</b>'; tlWrap.hidden=true;
+    return;
+  }
+  tlWrap.hidden=false;
+  const span=ceia-now;
+  const p1=clamp((ideal-now)/span*100,0,100), p2=clamp((limit-now)/span*100,0,100);
+  tlBand.style.left=p1+'%'; tlBand.style.width=Math.max(p2-p1,1.5)+'%';
+  if(now<ideal){
+    planStatus.className='plan-status info'; planStatus.textContent='🕐 ainda dá tempo — relaxa e separa os ingredientes';
+    cdLabel.textContent='faltam pro início ideal da salmoura';
+    cdTime.innerHTML=cdHTML(ideal-now);
+  }else if(now<limit){
+    planStatus.className='plan-status ok'; planStatus.textContent='✅ hora de começar! janela perfeita aberta';
+    cdLabel.textContent='a janela ideal fecha em';
+    cdTime.innerHTML=cdHTML(limit-now);
+    cardIdeal.classList.add('live');
+  }else{
+    planStatus.className='plan-status warn'; planStatus.textContent='⚠️ menos de 24 h — começa agora que ainda dá!';
+    cdLabel.textContent='corre! o peru vai pra mesa em';
+    cdTime.innerHTML=cdHTML(diff);
+    cardLimit.classList.add('hot');
+  }
+}
+function ceiaChanged(){
+  state.ceia=ceiaInput.value; store.set('ceia',state.ceia); renderPlan();
+}
+ceiaInput.addEventListener('input',ceiaChanged);
+ceiaInput.addEventListener('change',ceiaChanged);
+$$('.ceia-chip').forEach(b=>b.addEventListener('click',()=>{
+  ceiaInput.value=toLocalInput(defaultCeia(b.dataset.kind)); ceiaChanged();
+  toast(b.dataset.kind==='ceia'?'Ceia marcada: 24/12 às 21h 🎄':'Almoço marcado: 25/12 ao meio-dia 🍽️',{icon:'calendar'});
+}));
+renderPlan();
+setInterval(renderPlan,1000);
+
+/* ---------- copiar / imprimir / compartilhar ---------- */
+const RECIPE_TEXT=[
+  '🦃 SALMOURA DE NATAL DO BUBU — a receita do vídeo (peru de ±4 kg)','',
+  'A BASE LÍQUIDA:',
+  '• 5 L de água','• 260 g de sal','• 130 g de açúcar','• 18 g de bicarbonato de sódio (o segredo da maciez!)','• 90 g de glutamato (o famoso toque do chef)','',
+  'OS AROMÁTICOS:',
+  '• 1 cenoura','• 1 cebola média','• 1 cabeça de alho','• 3 pimentas de cheiro','• 2 talos de salsão','• 2 col. (sopa) de tempero completo','• 2 col. (sopa) de maionese (confia no Bubu!)','',
+  '📝 MODO DE FAZER:',
+  '1. Retire 2 xícaras da água e bata no liquidificador com todos os vegetais (cenoura, cebola, alho, pimentas, salsão) e o tempero completo.',
+  '2. Num recipiente grande (ou balde limpo exclusivo pra cozinha), coloque o restante da água e dissolva os secos (sal, açúcar, bicarbonato, glutamato). Misture o tempero batido e a maionese.',
+  '3. Mergulhe o Peru nessa piscina de sabor! Ele precisa ficar totalmente submerso. Se preferir, use um saco plástico resistente e tire todo o ar.',
+  '4. Leve para a geladeira de 24h a 48h.',
+  '5. Importante: depois desse tempo, descarte a marinada. Ela já cumpriu a missão dela.','',
+  '🧪 A MATEMÁTICA DO BUBU:',
+  '• Base Proteína: 4% de sal + 2% de açúcar (por kg de carne)',
+  '• Base Líquido: 2% de sal + 1% de açúcar (por kg de água)',
+  '• Aditivos (peso total = carne + água): 1% de glutamato + 0,2% de bicarbonato','',
+  'Salva pra não chorar no dia 24! Confia no Bubu 🤙🎄'
+].join('\n');
+$('#copyRecipe').addEventListener('click',async()=>{
+  const ok=await copyText(RECIPE_TEXT);
+  toast(ok?'Receita completa copiada! Salva aí pra não chorar no dia 24 😉':'Não consegui copiar — usa o botão de imprimir 🖨️',{icon:ok?'copy':'alert',tone:ok?'':'warn'});
+});
+const doPrint=()=>window.print();
+$('#printBtn').addEventListener('click',doPrint);
+$('#navPrint').addEventListener('click',doPrint);
+$('#shareBtn').addEventListener('click',async()=>{
+  const data={title:'Salmoura de Natal do Bubu 🦃',text:'A receita do vídeo: salmoura inteligente pro peru de Natal. Confia no Bubu!',url:location.href};
+  if(navigator.share){
+    try{ await navigator.share(data); }catch(e){ /* usuário cancelou — silêncio */ }
+  }else{
+    const ok=await copyText(data.text+'\n'+data.url);
+    toast(ok?'Link copiado! Manda no grupo da família 📲':'Não consegui compartilhar por aqui 😅',{icon:ok?'share':'alert',tone:ok?'':'warn'});
+  }
+});
+})();
+</script>
+</body>
+</html>
